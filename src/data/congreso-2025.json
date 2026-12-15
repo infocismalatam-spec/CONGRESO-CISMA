@@ -1,0 +1,364 @@
+{
+  "_COMO_EDITAR": "CÓMO EDITAR: cambia solo el texto que está entre comillas, a la derecha de los dos puntos. Las líneas que empiezan con _ son notas para ti y NO se muestran en la página. Cada sección tiene una nota _que_es que dice qué parte de la pantalla es.",
+
+  "_ESTE_ARCHIVO": "Todo lo que se ve en la página del CONGRESO 2025. Las secciones van en el mismo orden que en la página, de arriba hacia abajo.",
+
+  "portada": {
+    "_que_es": "Franja grande morada de arriba con el título, el lema, la sede y la fecha.",
+    "etiqueta": "Memorias del congreso",
+    "titulo": "Congreso 2025",
+    "lema": "El arte como motor de la innovación STEAM",
+    "sede": "CUT Laguna, México",
+    "fecha": "29 y 30 de octubre de 2025",
+    "texto_boton_volver": "Volver a las memorias",
+    "imagen_de_fondo": "https://picsum.photos/seed/portada2025/1600/700"
+  },
+
+  "resumen": {
+    "_que_es": "Texto a la izquierda con foto a la derecha, y debajo la fila de 4 cifras.",
+    "etiqueta": "Resumen",
+    "titulo": "Resumen de la edición",
+
+    "parrafos": ["La edición 2025 del congreso reunió a la comunidad educativa en torno a el papel del arte en STEAM y la evaluación formativa. Durante dos días se compartieron experiencias, investigaciones y buenas prácticas.", "Se presentaron 198 ponencias, se realizaron talleres prácticos y se contó con la participación de invitados de 16 países, en un ambiente de diálogo y colaboración."],
+
+    "imagen": "https://picsum.photos/seed/resumen2025/600/400",
+
+    "cifras": [
+      {
+        "_cifra": "Cifra 1 de 4",
+        "icono": "🎤",
+        "numero": "198",
+        "etiqueta": "Ponencias"
+      },
+
+      {
+        "_cifra": "Cifra 2 de 4",
+        "icono": "👥",
+        "numero": "2.500",
+        "etiqueta": "Asistentes"
+      },
+
+      {
+        "_cifra": "Cifra 3 de 4",
+        "icono": "🌎",
+        "numero": "16",
+        "etiqueta": "Países"
+      },
+
+      {
+        "_cifra": "Cifra 4 de 4",
+        "icono": "🛠️",
+        "numero": "14",
+        "etiqueta": "Talleres"
+      }
+    ]
+  },
+
+  "conferencistas": {
+    "_que_es": "4 tarjetas con foto redonda, nombre, cargo, país y título de la charla.",
+    "etiqueta": "Invitados",
+    "titulo": "Conferencistas invitados",
+    "subtitulo": "Voces destacadas de la educación STEAM.",
+
+    "lista": [
+      {
+        "_tarjeta": "Conferencista 1 de 4",
+        "nombre": "Dr. Carlos Ruiz",
+        "cargo": "Catedrática invitada",
+        "pais": "México",
+        "charla": "Del aula a la feria de ciencias",
+        "foto": "https://i.pravatar.cc/300?img=5"
+      },
+
+      {
+        "_tarjeta": "Conferencista 2 de 4",
+        "nombre": "Dra. Valentina Ortiz",
+        "cargo": "Investigador invitado",
+        "pais": "Colombia",
+        "charla": "Diseño de retos STEAM",
+        "foto": "https://i.pravatar.cc/300?img=6"
+      },
+
+      {
+        "_tarjeta": "Conferencista 3 de 4",
+        "nombre": "Dr. Mateo Vargas",
+        "cargo": "Catedrática invitada",
+        "pais": "Perú",
+        "charla": "Creatividad con programación",
+        "foto": "https://i.pravatar.cc/300?img=7"
+      },
+
+      {
+        "_tarjeta": "Conferencista 4 de 4",
+        "nombre": "Mtra. Paula Navarro",
+        "cargo": "Investigador invitado",
+        "pais": "Chile",
+        "charla": "Laboratorios de bajo costo",
+        "foto": "https://i.pravatar.cc/300?img=8"
+      }
+    ]
+  },
+
+  "programa": {
+    "_que_es": "Dos tarjetas (Día 1 y Día 2) con la agenda por horas.",
+    "etiqueta": "Agenda",
+    "titulo": "Programa del congreso",
+    "subtitulo": "Así se vivieron los dos días del evento.",
+
+    "dias": [
+      {
+        "_tarjeta": "Tarjeta del Día 1",
+        "nombre": "Día 1 · 29 de octubre",
+
+        "actividades": [
+          {
+            "_actividad": "Actividad 1",
+            "hora": "08:30",
+            "actividad": "Registro y bienvenida",
+            "lugar": "Vestíbulo principal"
+          },
+
+          {
+            "_actividad": "Actividad 2",
+            "hora": "09:30",
+            "actividad": "Ceremonia de inauguración",
+            "lugar": "Auditorio central"
+          },
+
+          {
+            "_actividad": "Actividad 3",
+            "hora": "10:30",
+            "actividad": "Conferencia magistral: Del aula a la feria de ciencias",
+            "lugar": "Auditorio central"
+          },
+
+          {
+            "_actividad": "Actividad 4",
+            "hora": "12:00",
+            "actividad": "Mesas de ponencias",
+            "lugar": "Salas A, B y C"
+          },
+
+          {
+            "_actividad": "Actividad 5",
+            "hora": "15:00",
+            "actividad": "Talleres simultáneos",
+            "lugar": "Laboratorios"
+          }
+        ]
+      },
+
+      {
+        "_tarjeta": "Tarjeta del Día 2",
+        "nombre": "Día 2 · 30 de octubre",
+
+        "actividades": [
+          {
+            "_actividad": "Actividad 1",
+            "hora": "09:00",
+            "actividad": "Conferencia magistral: Datos y ciudadanía digital",
+            "lugar": "Auditorio central"
+          },
+
+          {
+            "_actividad": "Actividad 2",
+            "hora": "10:30",
+            "actividad": "Presentación de proyectos estudiantiles",
+            "lugar": "Explanada"
+          },
+
+          {
+            "_actividad": "Actividad 3",
+            "hora": "12:00",
+            "actividad": "Panel: el futuro de STEAM",
+            "lugar": "Auditorio central"
+          },
+
+          {
+            "_actividad": "Actividad 4",
+            "hora": "14:30",
+            "actividad": "Entrega de reconocimientos",
+            "lugar": "Auditorio central"
+          },
+
+          {
+            "_actividad": "Actividad 5",
+            "hora": "16:00",
+            "actividad": "Clausura y brindis",
+            "lugar": "Jardín"
+          }
+        ]
+      }
+    ]
+  },
+
+  "ponencias": {
+    "_que_es": "Lista de ponencias destacadas, cada una con su eje temático.",
+    "etiqueta": "Trabajos",
+    "titulo": "Ponencias destacadas",
+    "subtitulo": "Algunos de los trabajos más comentados.",
+
+    "lista": [
+      {
+        "_tarjeta": "Ponencia 1 de 6",
+        "eje": "IA educativa",
+        "titulo": "Del aula a la feria de ciencias: experiencias en el aula",
+        "autores": "Dr. Carlos Ruiz, Mtra. Camila Duarte · CUT Laguna"
+      },
+
+      {
+        "_tarjeta": "Ponencia 2 de 6",
+        "eje": "Evaluación",
+        "titulo": "Datos y ciudadanía digital: experiencias en el aula",
+        "autores": "Dr. Andrés Salazar, Dra. Isabel Cortés · Univ. Nacional de Colombia"
+      },
+
+      {
+        "_tarjeta": "Ponencia 3 de 6",
+        "eje": "Formación docente",
+        "titulo": "Laboratorios de bajo costo: experiencias en el aula",
+        "autores": "Dr. Javier Morales, Mtra. Paula Navarro · UNAM"
+      },
+
+      {
+        "_tarjeta": "Ponencia 4 de 6",
+        "eje": "Gamificación",
+        "titulo": "Evaluar para aprender: experiencias en el aula",
+        "autores": "Dr. Mateo Vargas, Dra. Laura Méndez · PUCP Perú"
+      },
+
+      {
+        "_tarjeta": "Ponencia 5 de 6",
+        "eje": "Arte y STEAM",
+        "titulo": "Creatividad con programación: experiencias en el aula",
+        "autores": "Dr. Diego Fuentes, Mtra. Sofía Herrera · Univ. de Chile"
+      },
+
+      {
+        "_tarjeta": "Ponencia 6 de 6",
+        "eje": "Inclusión",
+        "titulo": "Robótica educativa para todos: experiencias en el aula",
+        "autores": "Dr. Ricardo Peña, Dra. Valentina Ortiz · Tec de Monterrey"
+      }
+    ]
+  },
+
+  "talleres": {
+    "_que_es": "3 tarjetas de talleres con foto, duración y descripción.",
+    "etiqueta": "Práctica",
+    "titulo": "Talleres",
+    "subtitulo": "Espacios prácticos para aprender haciendo.",
+
+    "lista": [
+      {
+        "_tarjeta": "Taller 1 de 3",
+        "titulo": "Evaluar para aprender",
+        "duracion": "2 horas",
+        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
+        "imagen": "https://picsum.photos/seed/taller20250/600/400"
+      },
+
+      {
+        "_tarjeta": "Taller 2 de 3",
+        "titulo": "Datos y ciudadanía digital",
+        "duracion": "3 horas",
+        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
+        "imagen": "https://picsum.photos/seed/taller20251/600/400"
+      },
+
+      {
+        "_tarjeta": "Taller 3 de 3",
+        "titulo": "Aprendizaje basado en proyectos",
+        "duracion": "4 horas",
+        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
+        "imagen": "https://picsum.photos/seed/taller20252/600/400"
+      }
+    ]
+  },
+
+  "galeria": {
+    "_que_es": "Cuadrícula de 6 fotos, cada una con su descripción abajo.",
+    "etiqueta": "Fotos",
+    "titulo": "Galería",
+    "subtitulo": "Momentos que nos reunieron.",
+
+    "fotos": [
+      {
+        "_foto": "Foto 1 de 6",
+        "imagen": "https://picsum.photos/seed/galeria20250/600/400",
+        "descripcion": "Ceremonia de inauguración"
+      },
+
+      {
+        "_foto": "Foto 2 de 6",
+        "imagen": "https://picsum.photos/seed/galeria20251/600/400",
+        "descripcion": "Conferencia magistral"
+      },
+
+      {
+        "_foto": "Foto 3 de 6",
+        "imagen": "https://picsum.photos/seed/galeria20252/600/400",
+        "descripcion": "Mesas de ponencias"
+      },
+
+      {
+        "_foto": "Foto 4 de 6",
+        "imagen": "https://picsum.photos/seed/galeria20253/600/400",
+        "descripcion": "Taller de robótica"
+      },
+
+      {
+        "_foto": "Foto 5 de 6",
+        "imagen": "https://picsum.photos/seed/galeria20254/600/400",
+        "descripcion": "Feria de proyectos"
+      },
+
+      {
+        "_foto": "Foto 6 de 6",
+        "imagen": "https://picsum.photos/seed/galeria20255/600/400",
+        "descripcion": "Clausura y brindis"
+      }
+    ]
+  },
+
+  "documentos": {
+    "_que_es": "3 tarjetas con botón de descarga. Cambia 'enlace' por la dirección real del archivo.",
+    "etiqueta": "Descargas",
+    "titulo": "Documentos del congreso",
+
+    "lista": [
+      {
+        "_tarjeta": "Documento 1 de 3",
+        "icono": "📘",
+        "nombre": "Libro de memorias",
+        "descripcion": "Compilación completa de las ponencias del congreso 2025.",
+        "texto_boton": "Descargar PDF",
+        "enlace": "#"
+      },
+
+      {
+        "_tarjeta": "Documento 2 de 3",
+        "icono": "🗓️",
+        "nombre": "Programa oficial",
+        "descripcion": "Agenda detallada con horarios y salas.",
+        "texto_boton": "Descargar PDF",
+        "enlace": "#"
+      },
+
+      {
+        "_tarjeta": "Documento 3 de 3",
+        "icono": "🏅",
+        "nombre": "Certificados",
+        "descripcion": "Consulta y descarga tu constancia de participación.",
+        "texto_boton": "Ir a certificados",
+        "enlace": "#"
+      }
+    ]
+  },
+
+  "otros_congresos": {
+    "_que_es": "Botones con los años para saltar a otro congreso (se generan solos).",
+    "etiqueta": "Explorar",
+    "titulo": "Ver otros congresos"
+  }
+}

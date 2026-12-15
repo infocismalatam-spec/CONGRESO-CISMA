@@ -1,0 +1,364 @@
+{
+  "_COMO_EDITAR": "CÓMO EDITAR: cambia solo el texto que está entre comillas, a la derecha de los dos puntos. Las líneas que empiezan con _ son notas para ti y NO se muestran en la página. Cada sección tiene una nota _que_es que dice qué parte de la pantalla es.",
+
+  "_ESTE_ARCHIVO": "Todo lo que se ve en la página del CONGRESO 2023. Las secciones van en el mismo orden que en la página, de arriba hacia abajo.",
+
+  "portada": {
+    "_que_es": "Franja grande morada de arriba con el título, el lema, la sede y la fecha.",
+    "etiqueta": "Memorias del congreso",
+    "titulo": "Congreso 2023",
+    "lema": "Pensamiento computacional desde las primeras edades",
+    "sede": "Ciudad de México, México",
+    "fecha": "19 y 20 de octubre de 2023",
+    "texto_boton_volver": "Volver a las memorias",
+    "imagen_de_fondo": "https://picsum.photos/seed/portada2023/1600/700"
+  },
+
+  "resumen": {
+    "_que_es": "Texto a la izquierda con foto a la derecha, y debajo la fila de 4 cifras.",
+    "etiqueta": "Resumen",
+    "titulo": "Resumen de la edición",
+
+    "parrafos": ["La edición 2023 del congreso reunió a la comunidad educativa en torno a pensamiento computacional y formación docente. Durante dos días se compartieron experiencias, investigaciones y buenas prácticas.", "Se presentaron 172 ponencias, se realizaron talleres prácticos y se contó con la participación de invitados de 14 países, en un ambiente de diálogo y colaboración."],
+
+    "imagen": "https://picsum.photos/seed/resumen2023/600/400",
+
+    "cifras": [
+      {
+        "_cifra": "Cifra 1 de 4",
+        "icono": "🎤",
+        "numero": "172",
+        "etiqueta": "Ponencias"
+      },
+
+      {
+        "_cifra": "Cifra 2 de 4",
+        "icono": "👥",
+        "numero": "2.200",
+        "etiqueta": "Asistentes"
+      },
+
+      {
+        "_cifra": "Cifra 3 de 4",
+        "icono": "🌎",
+        "numero": "14",
+        "etiqueta": "Países"
+      },
+
+      {
+        "_cifra": "Cifra 4 de 4",
+        "icono": "🛠️",
+        "numero": "18",
+        "etiqueta": "Talleres"
+      }
+    ]
+  },
+
+  "conferencistas": {
+    "_que_es": "4 tarjetas con foto redonda, nombre, cargo, país y título de la charla.",
+    "etiqueta": "Invitados",
+    "titulo": "Conferencistas invitados",
+    "subtitulo": "Voces destacadas de la educación STEAM.",
+
+    "lista": [
+      {
+        "_tarjeta": "Conferencista 1 de 4",
+        "nombre": "Dr. Andrés Salazar",
+        "cargo": "Catedrática invitada",
+        "pais": "Perú",
+        "charla": "Diseño de retos STEAM",
+        "foto": "https://i.pravatar.cc/300?img=13"
+      },
+
+      {
+        "_tarjeta": "Conferencista 2 de 4",
+        "nombre": "Mtra. Camila Duarte",
+        "cargo": "Investigador invitado",
+        "pais": "Chile",
+        "charla": "Creatividad con programación",
+        "foto": "https://i.pravatar.cc/300?img=14"
+      },
+
+      {
+        "_tarjeta": "Conferencista 3 de 4",
+        "nombre": "Dr. Diego Fuentes",
+        "cargo": "Catedrática invitada",
+        "pais": "Argentina",
+        "charla": "Laboratorios de bajo costo",
+        "foto": "https://i.pravatar.cc/300?img=15"
+      },
+
+      {
+        "_tarjeta": "Conferencista 4 de 4",
+        "nombre": "Dra. Laura Méndez",
+        "cargo": "Investigador invitado",
+        "pais": "Ecuador",
+        "charla": "Del aula a la feria de ciencias",
+        "foto": "https://i.pravatar.cc/300?img=16"
+      }
+    ]
+  },
+
+  "programa": {
+    "_que_es": "Dos tarjetas (Día 1 y Día 2) con la agenda por horas.",
+    "etiqueta": "Agenda",
+    "titulo": "Programa del congreso",
+    "subtitulo": "Así se vivieron los dos días del evento.",
+
+    "dias": [
+      {
+        "_tarjeta": "Tarjeta del Día 1",
+        "nombre": "Día 1 · 19 de octubre",
+
+        "actividades": [
+          {
+            "_actividad": "Actividad 1",
+            "hora": "08:30",
+            "actividad": "Registro y bienvenida",
+            "lugar": "Vestíbulo principal"
+          },
+
+          {
+            "_actividad": "Actividad 2",
+            "hora": "09:30",
+            "actividad": "Ceremonia de inauguración",
+            "lugar": "Auditorio central"
+          },
+
+          {
+            "_actividad": "Actividad 3",
+            "hora": "10:30",
+            "actividad": "Conferencia magistral: Diseño de retos STEAM",
+            "lugar": "Auditorio central"
+          },
+
+          {
+            "_actividad": "Actividad 4",
+            "hora": "12:00",
+            "actividad": "Mesas de ponencias",
+            "lugar": "Salas A, B y C"
+          },
+
+          {
+            "_actividad": "Actividad 5",
+            "hora": "15:00",
+            "actividad": "Talleres simultáneos",
+            "lugar": "Laboratorios"
+          }
+        ]
+      },
+
+      {
+        "_tarjeta": "Tarjeta del Día 2",
+        "nombre": "Día 2 · 20 de octubre",
+
+        "actividades": [
+          {
+            "_actividad": "Actividad 1",
+            "hora": "09:00",
+            "actividad": "Conferencia magistral: Aprendizaje basado en proyectos",
+            "lugar": "Auditorio central"
+          },
+
+          {
+            "_actividad": "Actividad 2",
+            "hora": "10:30",
+            "actividad": "Presentación de proyectos estudiantiles",
+            "lugar": "Explanada"
+          },
+
+          {
+            "_actividad": "Actividad 3",
+            "hora": "12:00",
+            "actividad": "Panel: el futuro de STEAM",
+            "lugar": "Auditorio central"
+          },
+
+          {
+            "_actividad": "Actividad 4",
+            "hora": "14:30",
+            "actividad": "Entrega de reconocimientos",
+            "lugar": "Auditorio central"
+          },
+
+          {
+            "_actividad": "Actividad 5",
+            "hora": "16:00",
+            "actividad": "Clausura y brindis",
+            "lugar": "Jardín"
+          }
+        ]
+      }
+    ]
+  },
+
+  "ponencias": {
+    "_que_es": "Lista de ponencias destacadas, cada una con su eje temático.",
+    "etiqueta": "Trabajos",
+    "titulo": "Ponencias destacadas",
+    "subtitulo": "Algunos de los trabajos más comentados.",
+
+    "lista": [
+      {
+        "_tarjeta": "Ponencia 1 de 6",
+        "eje": "Formación docente",
+        "titulo": "Diseño de retos STEAM: experiencias en el aula",
+        "autores": "Dr. Andrés Salazar, Dra. Isabel Cortés · UNAM"
+      },
+
+      {
+        "_tarjeta": "Ponencia 2 de 6",
+        "eje": "Gamificación",
+        "titulo": "Aprendizaje basado en proyectos: experiencias en el aula",
+        "autores": "Dr. Javier Morales, Mtra. Paula Navarro · PUCP Perú"
+      },
+
+      {
+        "_tarjeta": "Ponencia 3 de 6",
+        "eje": "Arte y STEAM",
+        "titulo": "Del aula a la feria de ciencias: experiencias en el aula",
+        "autores": "Dr. Mateo Vargas, Dra. Laura Méndez · Univ. de Chile"
+      },
+
+      {
+        "_tarjeta": "Ponencia 4 de 6",
+        "eje": "Inclusión",
+        "titulo": "Datos y ciudadanía digital: experiencias en el aula",
+        "autores": "Dr. Diego Fuentes, Mtra. Sofía Herrera · Tec de Monterrey"
+      },
+
+      {
+        "_tarjeta": "Ponencia 5 de 6",
+        "eje": "Matemáticas",
+        "titulo": "Laboratorios de bajo costo: experiencias en el aula",
+        "autores": "Dr. Ricardo Peña, Dra. Valentina Ortiz · Univ. de Salamanca"
+      },
+
+      {
+        "_tarjeta": "Ponencia 6 de 6",
+        "eje": "Robótica",
+        "titulo": "Evaluar para aprender: experiencias en el aula",
+        "autores": "Dr. Carlos Ruiz, Mtra. Camila Duarte · Univ. de La Rioja"
+      }
+    ]
+  },
+
+  "talleres": {
+    "_que_es": "3 tarjetas de talleres con foto, duración y descripción.",
+    "etiqueta": "Práctica",
+    "titulo": "Talleres",
+    "subtitulo": "Espacios prácticos para aprender haciendo.",
+
+    "lista": [
+      {
+        "_tarjeta": "Taller 1 de 3",
+        "titulo": "Datos y ciudadanía digital",
+        "duracion": "2 horas",
+        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
+        "imagen": "https://picsum.photos/seed/taller20230/600/400"
+      },
+
+      {
+        "_tarjeta": "Taller 2 de 3",
+        "titulo": "Aprendizaje basado en proyectos",
+        "duracion": "3 horas",
+        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
+        "imagen": "https://picsum.photos/seed/taller20231/600/400"
+      },
+
+      {
+        "_tarjeta": "Taller 3 de 3",
+        "titulo": "Robótica educativa para todos",
+        "duracion": "4 horas",
+        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
+        "imagen": "https://picsum.photos/seed/taller20232/600/400"
+      }
+    ]
+  },
+
+  "galeria": {
+    "_que_es": "Cuadrícula de 6 fotos, cada una con su descripción abajo.",
+    "etiqueta": "Fotos",
+    "titulo": "Galería",
+    "subtitulo": "Momentos que nos reunieron.",
+
+    "fotos": [
+      {
+        "_foto": "Foto 1 de 6",
+        "imagen": "https://picsum.photos/seed/galeria20230/600/400",
+        "descripcion": "Ceremonia de inauguración"
+      },
+
+      {
+        "_foto": "Foto 2 de 6",
+        "imagen": "https://picsum.photos/seed/galeria20231/600/400",
+        "descripcion": "Conferencia magistral"
+      },
+
+      {
+        "_foto": "Foto 3 de 6",
+        "imagen": "https://picsum.photos/seed/galeria20232/600/400",
+        "descripcion": "Mesas de ponencias"
+      },
+
+      {
+        "_foto": "Foto 4 de 6",
+        "imagen": "https://picsum.photos/seed/galeria20233/600/400",
+        "descripcion": "Taller de robótica"
+      },
+
+      {
+        "_foto": "Foto 5 de 6",
+        "imagen": "https://picsum.photos/seed/galeria20234/600/400",
+        "descripcion": "Feria de proyectos"
+      },
+
+      {
+        "_foto": "Foto 6 de 6",
+        "imagen": "https://picsum.photos/seed/galeria20235/600/400",
+        "descripcion": "Clausura y brindis"
+      }
+    ]
+  },
+
+  "documentos": {
+    "_que_es": "3 tarjetas con botón de descarga. Cambia 'enlace' por la dirección real del archivo.",
+    "etiqueta": "Descargas",
+    "titulo": "Documentos del congreso",
+
+    "lista": [
+      {
+        "_tarjeta": "Documento 1 de 3",
+        "icono": "📘",
+        "nombre": "Libro de memorias",
+        "descripcion": "Compilación completa de las ponencias del congreso 2023.",
+        "texto_boton": "Descargar PDF",
+        "enlace": "#"
+      },
+
+      {
+        "_tarjeta": "Documento 2 de 3",
+        "icono": "🗓️",
+        "nombre": "Programa oficial",
+        "descripcion": "Agenda detallada con horarios y salas.",
+        "texto_boton": "Descargar PDF",
+        "enlace": "#"
+      },
+
+      {
+        "_tarjeta": "Documento 3 de 3",
+        "icono": "🏅",
+        "nombre": "Certificados",
+        "descripcion": "Consulta y descarga tu constancia de participación.",
+        "texto_boton": "Ir a certificados",
+        "enlace": "#"
+      }
+    ]
+  },
+
+  "otros_congresos": {
+    "_que_es": "Botones con los años para saltar a otro congreso (se generan solos).",
+    "etiqueta": "Explorar",
+    "titulo": "Ver otros congresos"
+  }
+}

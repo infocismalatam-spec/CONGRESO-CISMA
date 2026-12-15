@@ -1,0 +1,148 @@
+{
+  "_COMO_EDITAR": "CÓMO EDITAR: cambia solo el texto que está entre comillas, a la derecha de los dos puntos. Las líneas que empiezan con _ son notas para ti y NO se muestran en la página. Cada sección tiene una nota _que_es que dice qué parte de la pantalla es.",
+
+  "_ESTE_ARCHIVO": "Controla lo que se repite en TODAS las páginas: encabezado, menú de navegación y pie de página.",
+
+  "encabezado": {
+    "_que_es": "Franja blanca de arriba: dos logos a la izquierda, el título, y el logo de UNIR a la derecha.",
+
+    "logos": [
+      {
+        "_logo": "Logo de la izquierda",
+        "imagen": "imagenes/logos/cut-laguna-color.png",
+        "descripcion": "CUT Laguna Universidad"
+      },
+
+      {
+        "_logo": "Logo del medio",
+        "imagen": "imagenes/logos/cisma-2026-color.png",
+        "descripcion": "CISMA 2026"
+      }
+    ],
+
+    "titulo_numero": "VI",
+    "titulo": "Congreso Internacional de STEAM y Metodologías Activas",
+
+    "logo_derecha": {
+      "_logo": "Logo de la derecha",
+      "imagen": "imagenes/logos/unir-color.png",
+      "descripcion": "UNIR"
+    },
+
+    "decoracion_izquierda": "imagenes/decoracion/encabezado-izquierda.png",
+    "decoracion_derecha": "imagenes/decoracion/encabezado-derecha.png"
+  },
+
+  "menu": {
+    "_que_es": "Barra morada debajo del encabezado. 'enlace' es la página a la que lleva cada botón.",
+
+    "botones": [
+      {
+        "_boton": "Botón 1",
+        "texto": "Inicio",
+        "enlace": "/"
+      },
+
+      {
+        "_boton": "Botón 2 (abre una lista de años)",
+        "texto": "Congresos",
+
+        "desplegable": [
+          {
+            "_opcion": "Opción 1",
+            "texto": "Congreso 2026",
+            "enlace": "/congreso/2026"
+          },
+
+          {
+            "_opcion": "Opción 2",
+            "texto": "Congreso 2025",
+            "enlace": "/congreso/2025"
+          },
+
+          {
+            "_opcion": "Opción 3",
+            "texto": "Congreso 2024",
+            "enlace": "/congreso/2024"
+          },
+
+          {
+            "_opcion": "Opción 4",
+            "texto": "Congreso 2023",
+            "enlace": "/congreso/2023"
+          },
+
+          {
+            "_opcion": "Opción 5",
+            "texto": "Congreso 2022",
+            "enlace": "/congreso/2022"
+          },
+
+          {
+            "_opcion": "Opción 6",
+            "texto": "Congreso 2021",
+            "enlace": "/congreso/2021"
+          },
+
+          {
+            "_opcion": "Opción 7",
+            "texto": "Congreso 2020",
+            "enlace": "/congreso/2020"
+          }
+        ]
+      }
+    ]
+  },
+
+  "pie_de_pagina": {
+    "_que_es": "Franja morada oscura al final de todas las páginas.",
+    "titulo": "Contacto",
+
+    "contactos": [
+      {
+        "_dato": "Dato 1",
+        "icono": "✉️",
+        "etiqueta": "Correo",
+        "valor": "contacto@cisma.com"
+      },
+
+      {
+        "_dato": "Dato 2",
+        "icono": "📞",
+        "etiqueta": "Teléfono",
+        "valor": "+52 800 123 4567"
+      },
+
+      {
+        "_dato": "Dato 3",
+        "icono": "📍",
+        "etiqueta": "Sede 2026",
+        "valor": "CUT Laguna, México"
+      }
+    ],
+
+    "logos": [
+      {
+        "_logo": "Logo 1",
+        "imagen": "imagenes/logos/cut-laguna-blanco.png",
+        "descripcion": "CUT Laguna"
+      },
+
+      {
+        "_logo": "Logo 2",
+        "imagen": "imagenes/logos/cisma-2026-blanco.png",
+        "descripcion": "CISMA 2026"
+      },
+
+      {
+        "_logo": "Logo 3",
+        "imagen": "imagenes/logos/unir-blanco.png",
+        "descripcion": "UNIR"
+      }
+    ],
+
+    "derechos": "© 2026 Congreso Internacional de STEAM y Metodologías Activas. Todos los derechos reservados.",
+    "decoracion_izquierda": "imagenes/decoracion/pie-izquierda.png",
+    "decoracion_derecha": "imagenes/decoracion/pie-derecha.png"
+  }
+}
