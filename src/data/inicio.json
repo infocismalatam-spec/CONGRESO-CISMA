@@ -1,8 +1,6 @@
 {
   "_COMO_EDITAR": "CÓMO EDITAR: cambia solo el texto que está entre comillas, a la derecha de los dos puntos. Las líneas que empiezan con _ son notas para ti y NO se muestran en la página. Cada sección tiene una nota _que_es que dice qué parte de la pantalla es.",
-
   "_ESTE_ARCHIVO": "Todo lo que se ve en la página de INICIO. Las secciones van en el mismo orden que en la página, de arriba hacia abajo.",
-
   "portada_principal": {
     "_que_es": "Zona grande de arriba: foto a la izquierda y título a la derecha.",
     "texto_pequeno": "VI Congreso Internacional de",
@@ -12,20 +10,17 @@
     "fecha": "29 y 30 de octubre de 2026",
     "imagen": "imagenes/ilustracion-estudiantes.png"
   },
-
   "introduccion": {
     "_que_es": "Texto de la izquierda, justo debajo de la portada.",
     "etiqueta": "Bienvenida",
     "titulo": "Memorias del Congreso de STEAM y Metodologías Activas",
     "texto": "Revisa cada edición del congreso: ponencias, talleres, conferencias y los momentos que nos reunieron."
   },
-
   "sobre_el_congreso": {
     "_que_es": "Texto de la derecha (junto a la introducción) y la fila de 4 cifras de abajo.",
     "titulo": "Sobre el congreso",
     "frase_corta": "Espacio internacional para compartir experiencias de innovación educativa.",
     "texto_largo": "Cada año reunimos a docentes, investigadores y estudiantes de distintos países para dialogar sobre STEAM, aprendizaje basado en proyectos y metodologías activas, con conferencias, talleres y mesas de trabajo.",
-
     "cifras": [
       {
         "_cifra": "Cifra 1 de 4",
@@ -33,21 +28,18 @@
         "numero": "7",
         "etiqueta": "Ediciones"
       },
-
       {
         "_cifra": "Cifra 2 de 4",
         "icono": "🎤",
         "numero": "1.148",
         "etiqueta": "Ponencias"
       },
-
       {
         "_cifra": "Cifra 3 de 4",
         "icono": "👥",
         "numero": "14.800",
         "etiqueta": "Asistencias"
       },
-
       {
         "_cifra": "Cifra 4 de 4",
         "icono": "🌎",
@@ -56,40 +48,34 @@
       }
     ]
   },
-
   "memorias_por_anio": {
     "_que_es": "Lista de filas, una por año. Cada fila: texto a la izquierda y 3 fotos a la derecha. El botón lleva a la página de ese congreso.",
     "etiqueta": "Archivo",
     "titulo": "Memorias por año",
     "subtitulo": "Consulta las memorias de cada congreso y descubre sus contenidos.",
-
     "congresos": [
       {
         "_fila": "Fila del Congreso 2026",
         "anio": 2026,
         "sede": "CUT Laguna, México",
         "fecha": "29 y 30 de octubre de 2026",
-        "descripcion": "Edición dedicada a inteligencia artificial en el aula, aprendizaje basado en proyectos y robótica educativa, con 214 ponencias y asistentes de 18 países.",
+        "descripcion": "VI edición: inteligencia artificial en el aula, metodologías activas y liderazgo pedagógico, con 11 webinars internacionales y el lanzamiento del Libro de Memorias.",
         "texto_boton": "Ver memorias",
-
         "fotos": [
           {
             "_foto": "Foto 1 de 3",
-            "imagen": "https://picsum.photos/seed/inicio20260/600/400"
+            "imagen": "imagenes/2026/lanzamiento.jpg"
           },
-
           {
             "_foto": "Foto 2 de 3",
-            "imagen": "https://picsum.photos/seed/inicio20261/600/400"
+            "imagen": "imagenes/2026/socializacion-tolima.jpg"
           },
-
           {
             "_foto": "Foto 3 de 3",
-            "imagen": "https://picsum.photos/seed/inicio20262/600/400"
+            "imagen": "imagenes/2026/taller-origami.jpg"
           }
         ]
       },
-
       {
         "_fila": "Fila del Congreso 2025",
         "anio": 2025,
@@ -97,25 +83,21 @@
         "fecha": "29 y 30 de octubre de 2025",
         "descripcion": "Edición dedicada a el papel del arte en STEAM y la evaluación formativa, con 198 ponencias y asistentes de 16 países.",
         "texto_boton": "Ver memorias",
-
         "fotos": [
           {
             "_foto": "Foto 1 de 3",
             "imagen": "https://picsum.photos/seed/inicio20250/600/400"
           },
-
           {
             "_foto": "Foto 2 de 3",
             "imagen": "https://picsum.photos/seed/inicio20251/600/400"
           },
-
           {
             "_foto": "Foto 3 de 3",
             "imagen": "https://picsum.photos/seed/inicio20252/600/400"
           }
         ]
       },
-
       {
         "_fila": "Fila del Congreso 2024",
         "anio": 2024,
@@ -123,25 +105,21 @@
         "fecha": "17 y 18 de octubre de 2024",
         "descripcion": "Edición dedicada a gamificación y aprendizaje colaborativo, con 181 ponencias y asistentes de 15 países.",
         "texto_boton": "Ver memorias",
-
         "fotos": [
           {
             "_foto": "Foto 1 de 3",
             "imagen": "https://picsum.photos/seed/inicio20240/600/400"
           },
-
           {
             "_foto": "Foto 2 de 3",
             "imagen": "https://picsum.photos/seed/inicio20241/600/400"
           },
-
           {
             "_foto": "Foto 3 de 3",
             "imagen": "https://picsum.photos/seed/inicio20242/600/400"
           }
         ]
       },
-
       {
         "_fila": "Fila del Congreso 2023",
         "anio": 2023,
@@ -149,25 +127,21 @@
         "fecha": "19 y 20 de octubre de 2023",
         "descripcion": "Edición dedicada a pensamiento computacional y formación docente, con 172 ponencias y asistentes de 14 países.",
         "texto_boton": "Ver memorias",
-
         "fotos": [
           {
             "_foto": "Foto 1 de 3",
             "imagen": "https://picsum.photos/seed/inicio20230/600/400"
           },
-
           {
             "_foto": "Foto 2 de 3",
             "imagen": "https://picsum.photos/seed/inicio20231/600/400"
           },
-
           {
             "_foto": "Foto 3 de 3",
             "imagen": "https://picsum.photos/seed/inicio20232/600/400"
           }
         ]
       },
-
       {
         "_fila": "Fila del Congreso 2022",
         "anio": 2022,
@@ -175,25 +149,21 @@
         "fecha": "20 y 21 de octubre de 2022",
         "descripcion": "Edición dedicada a modalidad híbrida, aula invertida y laboratorios remotos, con 159 ponencias y asistentes de 12 países.",
         "texto_boton": "Ver memorias",
-
         "fotos": [
           {
             "_foto": "Foto 1 de 3",
             "imagen": "https://picsum.photos/seed/inicio20220/600/400"
           },
-
           {
             "_foto": "Foto 2 de 3",
             "imagen": "https://picsum.photos/seed/inicio20221/600/400"
           },
-
           {
             "_foto": "Foto 3 de 3",
             "imagen": "https://picsum.photos/seed/inicio20222/600/400"
           }
         ]
       },
-
       {
         "_fila": "Fila del Congreso 2021",
         "anio": 2021,
@@ -201,25 +171,21 @@
         "fecha": "21 y 22 de octubre de 2021",
         "descripcion": "Edición dedicada a herramientas digitales y enseñanza remota, con 143 ponencias y asistentes de 11 países.",
         "texto_boton": "Ver memorias",
-
         "fotos": [
           {
             "_foto": "Foto 1 de 3",
             "imagen": "https://picsum.photos/seed/inicio20210/600/400"
           },
-
           {
             "_foto": "Foto 2 de 3",
             "imagen": "https://picsum.photos/seed/inicio20211/600/400"
           },
-
           {
             "_foto": "Foto 3 de 3",
             "imagen": "https://picsum.photos/seed/inicio20212/600/400"
           }
         ]
       },
-
       {
         "_fila": "Fila del Congreso 2020",
         "anio": 2020,
@@ -227,18 +193,15 @@
         "fecha": "22 y 23 de octubre de 2020",
         "descripcion": "Edición dedicada a adaptación educativa en pandemia, con 81 ponencias y asistentes de 8 países.",
         "texto_boton": "Ver memorias",
-
         "fotos": [
           {
             "_foto": "Foto 1 de 3",
             "imagen": "https://picsum.photos/seed/inicio20200/600/400"
           },
-
           {
             "_foto": "Foto 2 de 3",
             "imagen": "https://picsum.photos/seed/inicio20201/600/400"
           },
-
           {
             "_foto": "Foto 3 de 3",
             "imagen": "https://picsum.photos/seed/inicio20202/600/400"

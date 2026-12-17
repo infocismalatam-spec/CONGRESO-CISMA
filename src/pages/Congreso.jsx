@@ -6,7 +6,7 @@ const Titulo = ({e,t,s}) => <div className="cab"><span className="eyebrow">{e}</
 export default function Congreso(){
   const {anio} = useParams(), d = data[anio]
   if(!d) return <Navigate to="/"/>
-  const p=d.portada, r=d.resumen, cf=d.conferencistas, pr=d.programa, po=d.ponencias, ta=d.talleres, ga=d.galeria, dc=d.documentos
+  const p=d.portada, r=d.resumen, cf=d.conferencistas, pr=d.programa, po=d.ponencias, ta=d.talleres, ga=d.galeria
   const years = Object.keys(data).sort((a,b)=>b-a)
   return (<>
     <section className="portada" style={{backgroundImage:`linear-gradient(100deg,rgba(60,12,110,.94) 10%,rgba(216,27,138,.72)),url(${src(p.imagen_de_fondo)})`}}>
@@ -33,9 +33,6 @@ export default function Congreso(){
 
       <section className="sec"><Titulo e={ga.etiqueta} t={ga.titulo} s={ga.subtitulo}/>
         <div className="g g3 gal">{ga.fotos.map((x,i)=><figure key={i}><Img s={x.imagen} alt={x.descripcion}/><figcaption>{x.descripcion}</figcaption></figure>)}</div></section>
-
-      <section className="sec"><Titulo e={dc.etiqueta} t={dc.titulo}/>
-        <div className="g g3">{dc.lista.map((x,i)=><div className="tar doc" key={i}><i>{x.icono}</i><h3>{x.nombre}</h3><p>{x.descripcion}</p><a className="btn" href={x.enlace}>{x.texto_boton}</a></div>)}</div></section>
 
       <section className="sec otros"><Titulo e={d.otros_congresos.etiqueta} t={d.otros_congresos.titulo}/>
         <div className="anios">{years.map(y=><Link key={y} className={y===anio?'on':''} to={`/congreso/${y}`}>{y}</Link>)}</div></section>

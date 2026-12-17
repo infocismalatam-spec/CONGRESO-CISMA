@@ -8,14 +8,8 @@
 
     "logos": [
       {
-        "_logo": "Logo de la izquierda",
-        "imagen": "imagenes/logos/cut-laguna-color.png",
-        "descripcion": "CUT Laguna Universidad"
-      },
-
-      {
-        "_logo": "Logo del medio",
-        "imagen": "imagenes/logos/cisma-2026-color.png",
+        "_logo": "Logo CISMA",
+        "imagen": "imagenes/logos/cisma-2026-blanco.png",
         "descripcion": "CISMA 2026"
       }
     ],
@@ -23,11 +17,7 @@
     "titulo_numero": "VI",
     "titulo": "Congreso Internacional de STEAM y Metodologías Activas",
 
-    "logo_derecha": {
-      "_logo": "Logo de la derecha",
-      "imagen": "imagenes/logos/unir-color.png",
-      "descripcion": "UNIR"
-    },
+    "logo_derecha": {},
 
     "decoracion_izquierda": "imagenes/decoracion/encabezado-izquierda.png",
     "decoracion_derecha": "imagenes/decoracion/encabezado-derecha.png"
@@ -123,21 +113,9 @@
 
     "logos": [
       {
-        "_logo": "Logo 1",
-        "imagen": "imagenes/logos/cut-laguna-blanco.png",
-        "descripcion": "CUT Laguna"
-      },
-
-      {
-        "_logo": "Logo 2",
+        "_logo": "Logo CISMA",
         "imagen": "imagenes/logos/cisma-2026-blanco.png",
         "descripcion": "CISMA 2026"
-      },
-
-      {
-        "_logo": "Logo 3",
-        "imagen": "imagenes/logos/unir-blanco.png",
-        "descripcion": "UNIR"
       }
     ],
 

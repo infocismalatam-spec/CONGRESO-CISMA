@@ -1,341 +1,356 @@
 {
   "_COMO_EDITAR": "CÓMO EDITAR: cambia solo el texto que está entre comillas, a la derecha de los dos puntos. Las líneas que empiezan con _ son notas para ti y NO se muestran en la página. Cada sección tiene una nota _que_es que dice qué parte de la pantalla es.",
-
   "_ESTE_ARCHIVO": "Todo lo que se ve en la página del CONGRESO 2026. Las secciones van en el mismo orden que en la página, de arriba hacia abajo.",
-
   "portada": {
     "_que_es": "Franja grande morada de arriba con el título, el lema, la sede y la fecha.",
     "etiqueta": "Memorias del congreso",
-    "titulo": "Congreso 2026",
-    "lema": "Inteligencia artificial y creatividad al servicio del aula",
-    "sede": "CUT Laguna, México",
+    "titulo": "CISMA 2026",
+    "lema": "Juntos por una educación más innovadora",
+    "sede": "CUT Laguna, México · actividades en línea",
     "fecha": "29 y 30 de octubre de 2026",
     "texto_boton_volver": "Volver a las memorias",
-    "imagen_de_fondo": "https://picsum.photos/seed/portada2026/1600/700"
+    "imagen_de_fondo": "imagenes/2026/portada.jpg"
   },
-
   "resumen": {
     "_que_es": "Texto a la izquierda con foto a la derecha, y debajo la fila de 4 cifras.",
     "etiqueta": "Resumen",
-    "titulo": "Resumen de la edición",
-
-    "parrafos": ["La edición 2026 del congreso reunió a la comunidad educativa en torno a inteligencia artificial en el aula, aprendizaje basado en proyectos y robótica educativa. Durante dos días se compartieron experiencias, investigaciones y buenas prácticas.", "Se presentaron 214 ponencias, se realizaron talleres prácticos y se contó con la participación de invitados de 18 países, en un ambiente de diálogo y colaboración."],
-
-    "imagen": "https://picsum.photos/seed/resumen2026/600/400",
-
+    "titulo": "Resumen del VI Congreso",
+    "parrafos": [
+      "El VI Congreso Internacional de STEAM y Metodologías Activas (CISMA 2026) reunió a docentes, investigadores y estudiantes de distintos países en torno a la inteligencia artificial en el aula, las metodologías activas y el liderazgo pedagógico.",
+      "El año comenzó el 23 de marzo con el lanzamiento del Libro de Memorias del V Congreso (Editorial Didaxis) y continuó con webinars internacionales gratuitos. El equipo lo lideran Marcos Chacón Castro, Director General, y Leticia Solano, Coordinadora Académica Internacional."
+    ],
+    "imagen": "imagenes/2026/equipo.jpg",
     "cifras": [
       {
         "_cifra": "Cifra 1 de 4",
         "icono": "🎤",
-        "numero": "214",
-        "etiqueta": "Ponencias"
+        "numero": "11",
+        "etiqueta": "Webinars internacionales"
       },
-
       {
         "_cifra": "Cifra 2 de 4",
         "icono": "👥",
-        "numero": "2.900",
+        "numero": "1.200",
         "etiqueta": "Asistentes"
       },
-
       {
         "_cifra": "Cifra 3 de 4",
         "icono": "🌎",
-        "numero": "18",
+        "numero": "16",
         "etiqueta": "Países"
       },
-
       {
         "_cifra": "Cifra 4 de 4",
         "icono": "🛠️",
-        "numero": "12",
+        "numero": "3",
         "etiqueta": "Talleres"
       }
     ]
   },
-
   "conferencistas": {
     "_que_es": "4 tarjetas con foto redonda, nombre, cargo, país y título de la charla.",
     "etiqueta": "Invitados",
     "titulo": "Conferencistas invitados",
-    "subtitulo": "Voces destacadas de la educación STEAM.",
-
+    "subtitulo": "Ponentes de los webinars internacionales CISMA 2026.",
     "lista": [
       {
-        "_tarjeta": "Conferencista 1 de 4",
-        "nombre": "Dra. Laura Méndez",
-        "cargo": "Catedrática invitada",
-        "pais": "España",
-        "charla": "Robótica educativa para todos",
-        "foto": "https://i.pravatar.cc/300?img=1"
+        "_tarjeta": "1 de 8",
+        "nombre": "Fernando Morales",
+        "cargo": "Ponente invitado",
+        "pais": "Guatemala",
+        "charla": "Evolución educativa: del modelo tradicional a la era de la IA",
+        "foto": "imagenes/2026/ponentes/fernando-morales.jpg"
       },
-
       {
-        "_tarjeta": "Conferencista 2 de 4",
-        "nombre": "Dr. Andrés Salazar",
-        "cargo": "Investigador invitado",
+        "_tarjeta": "2 de 8",
+        "nombre": "Ayrton Edwin Olea Gómez",
+        "cargo": "Ponente invitado",
         "pais": "México",
-        "charla": "Evaluar para aprender",
-        "foto": "https://i.pravatar.cc/300?img=2"
+        "charla": "IAG para la enseñanza en nivel medio superior",
+        "foto": "imagenes/2026/ponentes/ayrton.jpg"
       },
-
       {
-        "_tarjeta": "Conferencista 3 de 4",
-        "nombre": "Mtra. Camila Duarte",
-        "cargo": "Catedrática invitada",
-        "pais": "Colombia",
-        "charla": "Datos y ciudadanía digital",
-        "foto": "https://i.pravatar.cc/300?img=3"
+        "_tarjeta": "3 de 8",
+        "nombre": "Astrid Lizbeth Torregroza Olivero",
+        "cargo": "Creadora de MathModels Lab",
+        "pais": "Ponente invitada",
+        "charla": "De docente a creadora de MathModels Lab",
+        "foto": "imagenes/2026/ponentes/astrid.jpg"
       },
-
       {
-        "_tarjeta": "Conferencista 4 de 4",
-        "nombre": "Dr. Diego Fuentes",
-        "cargo": "Investigador invitado",
-        "pais": "Perú",
-        "charla": "Aprendizaje basado en proyectos",
-        "foto": "https://i.pravatar.cc/300?img=4"
+        "_tarjeta": "4 de 8",
+        "nombre": "Fernando José Hernández Gómez",
+        "cargo": "Investigador",
+        "pais": "Nicaragua",
+        "charla": "Inteligencia matemática interdisciplinaria e inteligencia artificial",
+        "foto": "imagenes/2026/ponentes/fernando-hernandez.jpg"
+      },
+      {
+        "_tarjeta": "5 de 8",
+        "nombre": "Adriana Elide Gutiérrez Islas",
+        "cargo": "Formadora de docentes",
+        "pais": "Ponente invitada",
+        "charla": "De la tendencia a la intención. Innovar, ¿para qué?",
+        "foto": "imagenes/2026/ponentes/adriana.jpg"
+      },
+      {
+        "_tarjeta": "6 de 8",
+        "nombre": "Mtro. Américo Sirvente",
+        "cargo": "Ponente invitado",
+        "pais": "Argentina",
+        "charla": "Juntos por una educación más innovadora",
+        "foto": "imagenes/2026/ponentes/americo.jpg"
+      },
+      {
+        "_tarjeta": "7 de 8",
+        "nombre": "María Eugenia Wibaux",
+        "cargo": "Ponente invitada",
+        "pais": "Argentina",
+        "charla": "Arquitectos del saber con IA en ABP",
+        "foto": "imagenes/2026/ponentes/maria-eugenia.jpg"
+      },
+      {
+        "_tarjeta": "8 de 8",
+        "nombre": "Albertina Armoa",
+        "cargo": "Conferencista",
+        "pais": "Argentina",
+        "charla": "Liderazgo pedagógico y desarrollo emocional en la era de la IA",
+        "foto": "imagenes/2026/ponentes/albertina.jpg"
       }
     ]
   },
-
   "programa": {
     "_que_es": "Dos tarjetas (Día 1 y Día 2) con la agenda por horas.",
     "etiqueta": "Agenda",
-    "titulo": "Programa del congreso",
-    "subtitulo": "Así se vivieron los dos días del evento.",
-
+    "titulo": "Agenda del año",
+    "subtitulo": "Del lanzamiento del libro al encuentro de octubre.",
     "dias": [
       {
-        "_tarjeta": "Tarjeta del Día 1",
-        "nombre": "Día 1 · 29 de octubre",
-
+        "nombre": "Marzo a junio",
         "actividades": [
           {
-            "_actividad": "Actividad 1",
-            "hora": "08:30",
-            "actividad": "Registro y bienvenida",
-            "lugar": "Vestíbulo principal"
+            "hora": "23 mar",
+            "actividad": "Lanzamiento del Libro de Memorias del V Congreso",
+            "lugar": "En línea"
           },
-
           {
-            "_actividad": "Actividad 2",
-            "hora": "09:30",
-            "actividad": "Ceremonia de inauguración",
-            "lugar": "Auditorio central"
+            "hora": "03 may",
+            "actividad": "Robots educativos con IA: competencias digitales docentes",
+            "lugar": "En línea"
           },
-
           {
-            "_actividad": "Actividad 3",
-            "hora": "10:30",
-            "actividad": "Conferencia magistral: Robótica educativa para todos",
-            "lugar": "Auditorio central"
+            "hora": "09 may",
+            "actividad": "Evolución educativa: del modelo tradicional a la era de la IA",
+            "lugar": "YouTube"
           },
-
           {
-            "_actividad": "Actividad 4",
-            "hora": "12:00",
-            "actividad": "Mesas de ponencias",
-            "lugar": "Salas A, B y C"
-          },
-
-          {
-            "_actividad": "Actividad 5",
-            "hora": "15:00",
-            "actividad": "Talleres simultáneos",
-            "lugar": "Laboratorios"
+            "hora": "19 jun",
+            "actividad": "IAG para la enseñanza en nivel medio superior",
+            "lugar": "YouTube"
           }
         ]
       },
-
       {
-        "_tarjeta": "Tarjeta del Día 2",
-        "nombre": "Día 2 · 30 de octubre",
-
+        "nombre": "Julio y agosto",
         "actividades": [
           {
-            "_actividad": "Actividad 1",
-            "hora": "09:00",
-            "actividad": "Conferencia magistral: Diseño de retos STEAM",
-            "lugar": "Auditorio central"
+            "hora": "01 jul",
+            "actividad": "Viviendo las TEP en el nivel medio superior",
+            "lugar": "YouTube"
           },
-
           {
-            "_actividad": "Actividad 2",
-            "hora": "10:30",
-            "actividad": "Presentación de proyectos estudiantiles",
-            "lugar": "Explanada"
+            "hora": "10 jul",
+            "actividad": "De docente a creadora de MathModels Lab",
+            "lugar": "YouTube"
           },
-
           {
-            "_actividad": "Actividad 3",
-            "hora": "12:00",
-            "actividad": "Panel: el futuro de STEAM",
-            "lugar": "Auditorio central"
+            "hora": "21 jul",
+            "actividad": "Viviendo las TEP en el nivel medio superior",
+            "lugar": "YouTube"
           },
-
           {
-            "_actividad": "Actividad 4",
-            "hora": "14:30",
-            "actividad": "Entrega de reconocimientos",
-            "lugar": "Auditorio central"
+            "hora": "10 ago",
+            "actividad": "Inteligencia matemática interdisciplinaria e IA",
+            "lugar": "YouTube"
           },
-
           {
-            "_actividad": "Actividad 5",
-            "hora": "16:00",
-            "actividad": "Clausura y brindis",
-            "lugar": "Jardín"
+            "hora": "28 ago",
+            "actividad": "De la tendencia a la intención. Innovar, ¿para qué?",
+            "lugar": "YouTube"
+          }
+        ]
+      },
+      {
+        "nombre": "Septiembre",
+        "actividades": [
+          {
+            "hora": "13 sep",
+            "actividad": "Webinar con el Mtro. Américo Sirvente",
+            "lugar": "Facebook y YouTube"
+          },
+          {
+            "hora": "17 sep",
+            "actividad": "Arquitectos del saber con IA en ABP",
+            "lugar": "En línea"
+          },
+          {
+            "hora": "24 sep",
+            "actividad": "Liderazgo pedagógico y desarrollo emocional en la era de la IA",
+            "lugar": "YouTube"
+          }
+        ]
+      },
+      {
+        "nombre": "Encuentro · 29 y 30 de octubre",
+        "actividades": [
+          {
+            "hora": "29 oct",
+            "actividad": "Inauguración y conferencias magistrales",
+            "lugar": "CUT Laguna"
+          },
+          {
+            "hora": "29 oct",
+            "actividad": "Mesas de ponencias y talleres",
+            "lugar": "CUT Laguna"
+          },
+          {
+            "hora": "30 oct",
+            "actividad": "Panel: IA y metodologías activas",
+            "lugar": "CUT Laguna"
+          },
+          {
+            "hora": "30 oct",
+            "actividad": "Reconocimientos y clausura",
+            "lugar": "CUT Laguna"
           }
         ]
       }
     ]
   },
-
   "ponencias": {
     "_que_es": "Lista de ponencias destacadas, cada una con su eje temático.",
     "etiqueta": "Trabajos",
     "titulo": "Ponencias destacadas",
-    "subtitulo": "Algunos de los trabajos más comentados.",
-
+    "subtitulo": "Temas que marcaron la conversación en 2026.",
     "lista": [
       {
-        "_tarjeta": "Ponencia 1 de 6",
-        "eje": "Robótica",
-        "titulo": "Robótica educativa para todos: experiencias en el aula",
-        "autores": "Dra. Laura Méndez, Dr. Javier Morales · Univ. de La Rioja"
+        "_tarjeta": "1 de 6",
+        "eje": "IA y robótica",
+        "titulo": "Competencias digitales y percepción de utilidad docente ante robots educativos con IA",
+        "autores": "Abiud Ademir Bermúdez Aguilar"
       },
-
       {
-        "_tarjeta": "Ponencia 2 de 6",
+        "_tarjeta": "2 de 6",
         "eje": "IA educativa",
-        "titulo": "Diseño de retos STEAM: experiencias en el aula",
-        "autores": "Mtra. Sofía Herrera, Dr. Mateo Vargas · CUT Laguna"
+        "titulo": "Evolución educativa: del modelo tradicional a la era de la IA",
+        "autores": "Fernando Morales"
       },
-
       {
-        "_tarjeta": "Ponencia 3 de 6",
-        "eje": "Evaluación",
-        "titulo": "Aprendizaje basado en proyectos: experiencias en el aula",
-        "autores": "Dra. Valentina Ortiz, Dr. Diego Fuentes · Univ. Nacional de Colombia"
+        "_tarjeta": "3 de 6",
+        "eje": "Matemáticas",
+        "titulo": "Inteligencia matemática interdisciplinaria aumentada por IA",
+        "autores": "Fernando José Hernández Gómez"
       },
-
       {
-        "_tarjeta": "Ponencia 4 de 6",
-        "eje": "Formación docente",
-        "titulo": "Del aula a la feria de ciencias: experiencias en el aula",
-        "autores": "Mtra. Camila Duarte, Dr. Ricardo Peña · UNAM"
+        "_tarjeta": "4 de 6",
+        "eje": "ABP",
+        "titulo": "Arquitectos del saber con IA en ABP",
+        "autores": "María Eugenia Wibaux"
       },
-
       {
-        "_tarjeta": "Ponencia 5 de 6",
-        "eje": "Gamificación",
-        "titulo": "Datos y ciudadanía digital: experiencias en el aula",
-        "autores": "Dra. Isabel Cortés, Dr. Carlos Ruiz · PUCP Perú"
+        "_tarjeta": "5 de 6",
+        "eje": "Liderazgo",
+        "titulo": "Liderazgo pedagógico y desarrollo emocional en la era de la IA",
+        "autores": "Albertina Armoa"
       },
-
       {
-        "_tarjeta": "Ponencia 6 de 6",
-        "eje": "Arte y STEAM",
-        "titulo": "Laboratorios de bajo costo: experiencias en el aula",
-        "autores": "Mtra. Paula Navarro, Dr. Andrés Salazar · Univ. de Chile"
+        "_tarjeta": "6 de 6",
+        "eje": "Innovación",
+        "titulo": "De la tendencia a la intención. Innovar, ¿para qué?",
+        "autores": "Adriana Elide Gutiérrez Islas"
       }
     ]
   },
-
   "talleres": {
     "_que_es": "3 tarjetas de talleres con foto, duración y descripción.",
     "etiqueta": "Práctica",
     "titulo": "Talleres",
     "subtitulo": "Espacios prácticos para aprender haciendo.",
-
     "lista": [
       {
         "_tarjeta": "Taller 1 de 3",
-        "titulo": "Del aula a la feria de ciencias",
+        "titulo": "Del origami al tangram",
         "duracion": "2 horas",
-        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
-        "imagen": "https://picsum.photos/seed/taller20260/600/400"
+        "descripcion": "Un viaje matemático a través de los grados usando papel y figuras geométricas.",
+        "imagen": "imagenes/2026/taller-origami.jpg"
       },
-
       {
         "_tarjeta": "Taller 2 de 3",
-        "titulo": "Diseño de retos STEAM",
+        "titulo": "IA generativa para planear clases",
         "duracion": "3 horas",
-        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
-        "imagen": "https://picsum.photos/seed/taller20261/600/400"
+        "descripcion": "Creación de actividades y rúbricas con apoyo de inteligencia artificial y criterio pedagógico.",
+        "imagen": "imagenes/2026/nativos-digitales.jpg"
       },
-
       {
         "_tarjeta": "Taller 3 de 3",
-        "titulo": "Creatividad con programación",
-        "duracion": "4 horas",
-        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
-        "imagen": "https://picsum.photos/seed/taller20262/600/400"
+        "titulo": "Retos STEAM con ABP",
+        "duracion": "3 horas",
+        "descripcion": "Diseño de proyectos interdisciplinarios pensados para las nuevas generaciones de estudiantes.",
+        "imagen": "imagenes/2026/generaciones.jpg"
       }
     ]
   },
-
   "galeria": {
     "_que_es": "Cuadrícula de 6 fotos, cada una con su descripción abajo.",
     "etiqueta": "Fotos",
     "titulo": "Galería",
     "subtitulo": "Momentos que nos reunieron.",
-
     "fotos": [
       {
         "_foto": "Foto 1 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20260/600/400",
-        "descripcion": "Ceremonia de inauguración"
+        "imagen": "imagenes/2026/lanzamiento.jpg",
+        "descripcion": "Lanzamiento del Libro de Memorias"
       },
-
       {
         "_foto": "Foto 2 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20261/600/400",
-        "descripcion": "Conferencia magistral"
+        "imagen": "imagenes/2026/equipo-organizador.jpg",
+        "descripcion": "Presentación del equipo organizador"
       },
-
       {
         "_foto": "Foto 3 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20262/600/400",
-        "descripcion": "Mesas de ponencias"
+        "imagen": "imagenes/2026/webinar-robots.jpg",
+        "descripcion": "Webinar sobre robots educativos con IA"
       },
-
       {
         "_foto": "Foto 4 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20263/600/400",
-        "descripcion": "Taller de robótica"
+        "imagen": "imagenes/2026/competencias-digitales.jpg",
+        "descripcion": "Competencias digitales docentes"
       },
-
       {
         "_foto": "Foto 5 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20264/600/400",
-        "descripcion": "Feria de proyectos"
+        "imagen": "imagenes/2026/socializacion-tolima.jpg",
+        "descripcion": "Socialización en la Universidad del Tolima"
       },
-
       {
         "_foto": "Foto 6 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20265/600/400",
-        "descripcion": "Clausura y brindis"
+        "imagen": "imagenes/2026/ponencia-presencial.jpg",
+        "descripcion": "Presentación de la ponencia"
       }
     ]
   },
-
   "documentos": {
     "_que_es": "3 tarjetas con botón de descarga. Cambia 'enlace' por la dirección real del archivo.",
     "etiqueta": "Descargas",
     "titulo": "Documentos del congreso",
-
     "lista": [
       {
         "_tarjeta": "Documento 1 de 3",
         "icono": "📘",
         "nombre": "Libro de memorias",
-        "descripcion": "Compilación completa de las ponencias del congreso 2026.",
+        "descripcion": "Memorias del V Congreso, presentadas en marzo de 2026 (Editorial Didaxis).",
         "texto_boton": "Descargar PDF",
         "enlace": "#"
       },
-
       {
         "_tarjeta": "Documento 2 de 3",
         "icono": "🗓️",
@@ -344,7 +359,6 @@
         "texto_boton": "Descargar PDF",
         "enlace": "#"
       },
-
       {
         "_tarjeta": "Documento 3 de 3",
         "icono": "🏅",
@@ -355,7 +369,6 @@
       }
     ]
   },
-
   "otros_congresos": {
     "_que_es": "Botones con los años para saltar a otro congreso (se generan solos).",
     "etiqueta": "Explorar",
