@@ -102,21 +102,21 @@
         "_fila": "Fila del Congreso 2024",
         "anio": 2024,
         "sede": "Bogotá, Colombia",
-        "fecha": "17 y 18 de octubre de 2024",
-        "descripcion": "Edición dedicada a gamificación y aprendizaje colaborativo, con 181 ponencias y asistentes de 15 países.",
+        "fecha": "31 de octubre y 1 de noviembre de 2024",
+        "descripcion": "IV CISMA en la Universidad Distrital Francisco José de Caldas: gamificación, proyectos STEAM, IA y proyectos estudiantiles.",
         "texto_boton": "Ver memorias",
         "fotos": [
           {
             "_foto": "Foto 1 de 3",
-            "imagen": "https://picsum.photos/seed/inicio20240/600/400"
+            "imagen": "imagenes/2024/galeria-21.jpg"
           },
           {
             "_foto": "Foto 2 de 3",
-            "imagen": "https://picsum.photos/seed/inicio20241/600/400"
+            "imagen": "imagenes/2024/galeria-22.jpg"
           },
           {
             "_foto": "Foto 3 de 3",
-            "imagen": "https://picsum.photos/seed/inicio20242/600/400"
+            "imagen": "imagenes/2024/galeria-25.jpg"
           }
         ]
       },
@@ -145,22 +145,22 @@
       {
         "_fila": "Fila del Congreso 2022",
         "anio": 2022,
-        "sede": "Lima, Perú",
-        "fecha": "20 y 21 de octubre de 2022",
-        "descripcion": "Edición dedicada a modalidad híbrida, aula invertida y laboratorios remotos, con 159 ponencias y asistentes de 12 países.",
+        "sede": "Ambato y Quito, Ecuador",
+        "fecha": "17, 18 y 19 de noviembre de 2022",
+        "descripcion": "II CISMA en modalidad híbrida en la Universidad Indoamérica: 32 charlas, un Festival Matemático y premios patrocinados.",
         "texto_boton": "Ver memorias",
         "fotos": [
           {
             "_foto": "Foto 1 de 3",
-            "imagen": "https://picsum.photos/seed/inicio20220/600/400"
+            "imagen": "imagenes/2022/galeria-37.jpg"
           },
           {
             "_foto": "Foto 2 de 3",
-            "imagen": "https://picsum.photos/seed/inicio20221/600/400"
+            "imagen": "imagenes/2022/festival-matematico.jpg"
           },
           {
             "_foto": "Foto 3 de 3",
-            "imagen": "https://picsum.photos/seed/inicio20222/600/400"
+            "imagen": "imagenes/2022/resumen.jpg"
           }
         ]
       },
@@ -209,5 +209,225 @@
         ]
       }
     ]
+  },
+  "identidad": {
+    "_que_es": "Bloque que pidió el profesor: objetivo, misión, equipo fundador, líneas de investigación, patrocinadores, auspiciadores y red de embajadores. Se muestra en la página principal, después de las cifras.",
+    "objetivo": {
+      "etiqueta": "Objetivo general",
+      "titulo": "Para qué existe CISMA",
+      "texto": "Crear un espacio internacional y gratuito donde docentes, investigadores y estudiantes compartan experiencias, investigaciones y buenas prácticas sobre STEAM y metodologías activas, para fortalecer la innovación educativa y el uso responsable de la tecnología en el aula."
+    },
+    "mision": {
+      "etiqueta": "Misión",
+      "titulo": "Lo que hacemos",
+      "texto": "Somos una comunidad académica latinoamericana que organiza congresos, webinars y proyectos colaborativos para formar docentes, visibilizar el trabajo de los estudiantes y conectar instituciones, con una mirada inclusiva, innovadora y basada en la evidencia."
+    },
+    "equipo": {
+      "etiqueta": "Equipo fundador",
+      "titulo": "Las personas detrás de CISMA",
+      "subtitulo": "Equipo organizador del congreso.",
+      "lista": [
+        {
+          "nombre": "Marcos Chacón Castro",
+          "cargo": "Director General",
+          "pais": "Colombia",
+          "foto": "imagenes/equipo/marcos-chacon.jpg"
+        },
+        {
+          "nombre": "Janio Jadán",
+          "cargo": "Director de Investigación",
+          "pais": "Ecuador",
+          "foto": "imagenes/equipo/janio-jadan.jpg"
+        },
+        {
+          "nombre": "Leticia Solano",
+          "cargo": "Coordinadora Académica Internacional",
+          "pais": "México",
+          "foto": "imagenes/equipo/leticia-solano.jpg"
+        },
+        {
+          "nombre": "Rita Aguilar",
+          "cargo": "Coordinadora Administrativa y Legal",
+          "pais": "México",
+          "foto": "imagenes/equipo/rita-aguilar.jpg"
+        },
+        {
+          "nombre": "Eva Argueta",
+          "cargo": "Coordinadora de Logística y Publicidad",
+          "pais": "Guatemala",
+          "foto": "imagenes/equipo/eva-argueta.jpg"
+        },
+        {
+          "nombre": "Oscar Iván Torres",
+          "cargo": "Asesor de Investigación y Procesamiento",
+          "pais": "Colombia",
+          "foto": "imagenes/equipo/oscar-ivan-torres.jpg"
+        },
+        {
+          "nombre": "Fernando Morales",
+          "cargo": "Coordinador de Gestión de Redes",
+          "pais": "Guatemala",
+          "foto": "imagenes/equipo/fernando-morales.jpg"
+        },
+        {
+          "nombre": "Ademir Bermúdez",
+          "cargo": "Coordinador de Tecnología",
+          "pais": "El Salvador",
+          "foto": "imagenes/equipo/ademir-bermudez.jpg"
+        }
+      ]
+    },
+    "lineas": {
+      "etiqueta": "Investigación",
+      "titulo": "Líneas de investigación",
+      "subtitulo": "Los temas que reúnen a la comunidad CISMA.",
+      "lista": [
+        {
+          "icono": "🎮",
+          "titulo": "Gamificación y juegos educativos",
+          "descripcion": "Juegos digitales, juegos serios y videojuegos creados por estudiantes."
+        },
+        {
+          "icono": "🤖",
+          "titulo": "Robótica y pensamiento computacional",
+          "descripcion": "Robótica educativa, programación y creatividad tecnológica en el aula."
+        },
+        {
+          "icono": "🧠",
+          "titulo": "Inteligencia artificial en la educación",
+          "descripcion": "Uso pedagógico y responsable de la IA generativa en la enseñanza."
+        },
+        {
+          "icono": "🧩",
+          "titulo": "Metodologías activas",
+          "descripcion": "Aprendizaje basado en proyectos, aula invertida y aprendizaje colaborativo."
+        },
+        {
+          "icono": "📐",
+          "titulo": "Innovación en matemáticas y ciencias",
+          "descripcion": "Simulaciones, modelado y estrategias para enseñar STEAM."
+        },
+        {
+          "icono": "👩‍🏫",
+          "titulo": "Competencias digitales y formación docente",
+          "descripcion": "Herramientas, liderazgo pedagógico y desarrollo profesional del profesorado."
+        }
+      ]
+    },
+    "patrocinadores": {
+      "etiqueta": "Aliados",
+      "titulo": "Patrocinadores",
+      "subtitulo": "Empresas que han apoyado el congreso con premios y herramientas.",
+      "lista": [
+        {
+          "nombre": "Genially",
+          "aporte": "5 licencias"
+        },
+        {
+          "nombre": "Scholastic",
+          "aporte": "10 licencias"
+        },
+        {
+          "nombre": "Matific",
+          "aporte": "50 licencias"
+        },
+        {
+          "nombre": "Juried",
+          "aporte": "5 licencias"
+        },
+        {
+          "nombre": "Empower TIC",
+          "aporte": "Curso de metodologías activas"
+        },
+        {
+          "nombre": "Innomath Latinoamérica",
+          "aporte": "Curso de resolución de problemas"
+        },
+        {
+          "nombre": "Mobbyt",
+          "aporte": "Patrocinador oficial"
+        },
+        {
+          "nombre": "Relace",
+          "aporte": "Patrocinador oficial"
+        }
+      ]
+    },
+    "auspiciadores": {
+      "etiqueta": "Respaldo",
+      "titulo": "Auspiciadores",
+      "subtitulo": "Instituciones que respaldan y reciben el congreso.",
+      "lista": [
+        {
+          "nombre": "CUT Laguna",
+          "pais": "México · sede 2026",
+          "logo": "imagenes/logos/cut-laguna-color.png"
+        },
+        {
+          "nombre": "UNIR",
+          "pais": "Fundación Universitaria Internacional de La Rioja",
+          "logo": "imagenes/logos/unir-color.png"
+        },
+        {
+          "nombre": "Universidad Distrital Francisco José de Caldas",
+          "pais": "Colombia · sede 2024"
+        },
+        {
+          "nombre": "Universidad Indoamérica",
+          "pais": "Ecuador · sede 2022"
+        },
+        {
+          "nombre": "Universidad del Tolima",
+          "pais": "Colombia"
+        }
+      ]
+    },
+    "embajadores": {
+      "etiqueta": "Comunidad",
+      "titulo": "Red de embajadores",
+      "subtitulo": "Personas que llevan CISMA a sus países. (Nombres de ejemplo: reemplázalos por los reales.)",
+      "lista": [
+        {
+          "pais": "Colombia",
+          "bandera": "🇨🇴",
+          "nombre": "Valeria Torres"
+        },
+        {
+          "pais": "México",
+          "bandera": "🇲🇽",
+          "nombre": "Diego Ramírez"
+        },
+        {
+          "pais": "Ecuador",
+          "bandera": "🇪🇨",
+          "nombre": "Paola Cevallos"
+        },
+        {
+          "pais": "Guatemala",
+          "bandera": "🇬🇹",
+          "nombre": "Luis Pérez"
+        },
+        {
+          "pais": "Argentina",
+          "bandera": "🇦🇷",
+          "nombre": "Julieta Ferrari"
+        },
+        {
+          "pais": "Perú",
+          "bandera": "🇵🇪",
+          "nombre": "Rodrigo Salazar"
+        },
+        {
+          "pais": "Chile",
+          "bandera": "🇨🇱",
+          "nombre": "Catalina Rojas"
+        },
+        {
+          "pais": "España",
+          "bandera": "🇪🇸",
+          "nombre": "Marta Ibáñez"
+        }
+      ]
+    }
   }
 }

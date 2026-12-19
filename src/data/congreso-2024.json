@@ -1,331 +1,337 @@
 {
   "_COMO_EDITAR": "CÓMO EDITAR: cambia solo el texto que está entre comillas, a la derecha de los dos puntos. Las líneas que empiezan con _ son notas para ti y NO se muestran en la página. Cada sección tiene una nota _que_es que dice qué parte de la pantalla es.",
-
   "_ESTE_ARCHIVO": "Todo lo que se ve en la página del CONGRESO 2024. Las secciones van en el mismo orden que en la página, de arriba hacia abajo.",
-
   "portada": {
     "_que_es": "Franja grande morada de arriba con el título, el lema, la sede y la fecha.",
     "etiqueta": "Memorias del congreso",
     "titulo": "Congreso 2024",
-    "lema": "Jugar para aprender: gamificación y colaboración",
-    "sede": "Bogotá, Colombia",
-    "fecha": "17 y 18 de octubre de 2024",
+    "lema": "IV CISMA: gamificación, proyectos STEAM e inteligencia artificial",
+    "sede": "Universidad Distrital Francisco José de Caldas · Bogotá, Colombia",
+    "fecha": "31 de octubre y 1 de noviembre de 2024",
     "texto_boton_volver": "Volver a las memorias",
-    "imagen_de_fondo": "https://picsum.photos/seed/portada2024/1600/700"
+    "imagen_de_fondo": "imagenes/2024/portada.jpg"
   },
-
   "resumen": {
     "_que_es": "Texto a la izquierda con foto a la derecha, y debajo la fila de 4 cifras.",
     "etiqueta": "Resumen",
     "titulo": "Resumen de la edición",
-
-    "parrafos": ["La edición 2024 del congreso reunió a la comunidad educativa en torno a gamificación y aprendizaje colaborativo. Durante dos días se compartieron experiencias, investigaciones y buenas prácticas.", "Se presentaron 181 ponencias, se realizaron talleres prácticos y se contó con la participación de invitados de 15 países, en un ambiente de diálogo y colaboración."],
-
-    "imagen": "https://picsum.photos/seed/resumen2024/600/400",
-
+    "parrafos": [
+      "El IV Congreso Internacional de STEAM y Metodologías Activas (CISMA 2024) se realizó el 31 de octubre y el 1 de noviembre como evento híbrido y gratuito, con sede presencial en la Universidad Distrital Francisco José de Caldas, en Bogotá, y transmisión virtual para quienes no pudieron asistir.",
+      "Se habló de gamificación, proyectos STEAM, tecnologías emergentes, innovación en matemáticas e inteligencia artificial. Además de las conferencias, estudiantes de Ecuador, Colombia y Costa Rica presentaron sus propios proyectos. El evento contó con el respaldo de la Universidad Indoamérica, la Universidad Distrital y UNIR."
+    ],
+    "imagen": "imagenes/2024/resumen.jpg",
     "cifras": [
       {
         "_cifra": "Cifra 1 de 4",
         "icono": "🎤",
-        "numero": "181",
-        "etiqueta": "Ponencias"
+        "numero": "13",
+        "etiqueta": "Charlas"
       },
-
       {
         "_cifra": "Cifra 2 de 4",
-        "icono": "👥",
-        "numero": "2.300",
-        "etiqueta": "Asistentes"
+        "icono": "🧑‍🎓",
+        "numero": "4",
+        "etiqueta": "Proyectos estudiantiles"
       },
-
       {
         "_cifra": "Cifra 3 de 4",
         "icono": "🌎",
-        "numero": "15",
-        "etiqueta": "Países"
+        "numero": "7",
+        "etiqueta": "Países de los ponentes"
       },
-
       {
         "_cifra": "Cifra 4 de 4",
-        "icono": "🛠️",
-        "numero": "16",
-        "etiqueta": "Talleres"
+        "icono": "📅",
+        "numero": "2",
+        "etiqueta": "Días de congreso"
       }
     ]
   },
-
   "conferencistas": {
     "_que_es": "4 tarjetas con foto redonda, nombre, cargo, país y título de la charla.",
     "etiqueta": "Invitados",
     "titulo": "Conferencistas invitados",
-    "subtitulo": "Voces destacadas de la educación STEAM.",
-
+    "subtitulo": "Voces de la educación STEAM de varios países.",
     "lista": [
       {
-        "_tarjeta": "Conferencista 1 de 4",
-        "nombre": "Mtra. Sofía Herrera",
-        "cargo": "Catedrática invitada",
-        "pais": "Colombia",
-        "charla": "Evaluar para aprender",
-        "foto": "https://i.pravatar.cc/300?img=9"
-      },
-
-      {
-        "_tarjeta": "Conferencista 2 de 4",
-        "nombre": "Dr. Javier Morales",
-        "cargo": "Investigador invitado",
-        "pais": "Perú",
-        "charla": "Datos y ciudadanía digital",
-        "foto": "https://i.pravatar.cc/300?img=10"
-      },
-
-      {
-        "_tarjeta": "Conferencista 3 de 4",
-        "nombre": "Dra. Isabel Cortés",
-        "cargo": "Catedrática invitada",
-        "pais": "Chile",
-        "charla": "Aprendizaje basado en proyectos",
-        "foto": "https://i.pravatar.cc/300?img=11"
-      },
-
-      {
-        "_tarjeta": "Conferencista 4 de 4",
-        "nombre": "Dr. Ricardo Peña",
-        "cargo": "Investigador invitado",
+        "_tarjeta": "Conferencista 1 de 8",
+        "nombre": "Germán Lanfranco",
+        "cargo": "Co-fundador de Mobbyt",
         "pais": "Argentina",
-        "charla": "Robótica educativa para todos",
-        "foto": "https://i.pravatar.cc/300?img=12"
+        "charla": "Videojuegos y metodologías activas con IA",
+        "foto": "imagenes/2024/ponentes/german-lanfranco.jpg"
+      },
+      {
+        "_tarjeta": "Conferencista 2 de 8",
+        "nombre": "Yetza Ximena Díaz Pinzón",
+        "cargo": "Mg. en enseñanza de las ciencias exactas y naturales",
+        "pais": "Colombia",
+        "charla": "Matemática estás ahí. Aliados del aprendizaje",
+        "foto": "imagenes/2024/ponentes/yetza-diaz.jpg"
+      },
+      {
+        "_tarjeta": "Conferencista 3 de 8",
+        "nombre": "Melkin Daniel Garzón Haad",
+        "cargo": "Local Lead del NASA Apps Challenge Chía",
+        "pais": "Colombia",
+        "charla": "NASA Apps Challenge Chía 2024: innovación local y desafíos en la ciencia ciudadana",
+        "foto": "imagenes/2024/ponentes/melkin-garzon.jpg"
+      },
+      {
+        "_tarjeta": "Conferencista 4 de 8",
+        "nombre": "Lisseth Milagros Urquiaga Robles",
+        "cargo": "Especialista en sistemas de gestión y emprendimiento",
+        "pais": "Perú",
+        "charla": "#SéDisruptivo con Design Thinking",
+        "foto": "imagenes/2024/ponentes/lisseth-urquiaga.jpg"
+      },
+      {
+        "_tarjeta": "Conferencista 5 de 8",
+        "nombre": "Karina Alejandra Sarro",
+        "cargo": "Directora de E-pekos",
+        "pais": "Argentina",
+        "charla": "IA generativa en el aula: impulsando la inclusión y la creatividad",
+        "foto": "imagenes/2024/ponentes/karina-sarro.jpg"
+      },
+      {
+        "_tarjeta": "Conferencista 6 de 8",
+        "nombre": "Juan José Sanmartín Rodríguez",
+        "cargo": "Profesor de Educación Secundaria",
+        "pais": "España",
+        "charla": "Aplicaciones de la IA en la enseñanza de matemáticas y ciencias: Flipped Classroom",
+        "foto": "imagenes/2024/ponentes/juan-jose-sanmartin.jpg"
+      },
+      {
+        "_tarjeta": "Conferencista 7 de 8",
+        "nombre": "Astrid Lizbeth Torregroza Olivero",
+        "cargo": "Lic. en Matemáticas y Física",
+        "pais": "Colombia",
+        "charla": "Math IA: desarrollando habilidades para emprender en el aula",
+        "foto": "imagenes/2024/ponentes/astrid-torregroza.jpg"
+      },
+      {
+        "_tarjeta": "Conferencista 8 de 8",
+        "nombre": "Antonio González Grez",
+        "cargo": "Coordinador IFE Living Lab, Tec de Monterrey",
+        "pais": "Chile",
+        "charla": "Desdigitalización y TecnologIA educativa",
+        "foto": "imagenes/2024/ponentes/antonio-gonzalez.jpg"
       }
     ]
   },
-
   "programa": {
     "_que_es": "Dos tarjetas (Día 1 y Día 2) con la agenda por horas.",
     "etiqueta": "Agenda",
     "titulo": "Programa del congreso",
-    "subtitulo": "Así se vivieron los dos días del evento.",
-
+    "subtitulo": "Dos días híbridos: presencial en Bogotá y transmisión virtual.",
     "dias": [
       {
-        "_tarjeta": "Tarjeta del Día 1",
-        "nombre": "Día 1 · 17 de octubre",
-
+        "_tarjeta": "Tarjeta de Día 1",
+        "nombre": "Día 1 · 31 de octubre",
         "actividades": [
           {
             "_actividad": "Actividad 1",
             "hora": "08:30",
             "actividad": "Registro y bienvenida",
-            "lugar": "Vestíbulo principal"
+            "lugar": "Edificio Sabio Caldas"
           },
-
           {
             "_actividad": "Actividad 2",
-            "hora": "09:30",
+            "hora": "09:00",
             "actividad": "Ceremonia de inauguración",
-            "lugar": "Auditorio central"
+            "lugar": "Edificio Sabio Caldas"
           },
-
           {
             "_actividad": "Actividad 3",
-            "hora": "10:30",
-            "actividad": "Conferencia magistral: Evaluar para aprender",
-            "lugar": "Auditorio central"
+            "hora": "09:30",
+            "actividad": "Videojuegos y metodologías activas con IA",
+            "lugar": "Edificio Sabio Caldas"
           },
-
           {
             "_actividad": "Actividad 4",
-            "hora": "12:00",
-            "actividad": "Mesas de ponencias",
-            "lugar": "Salas A, B y C"
+            "hora": "10:30",
+            "actividad": "Matemática estás ahí. Aliados del aprendizaje",
+            "lugar": "Edificio Sabio Caldas"
           },
-
           {
             "_actividad": "Actividad 5",
+            "hora": "11:30",
+            "actividad": "Singy: un entrenador digital para aprender matemáticas con el método Singapur",
+            "lugar": "Edificio Sabio Caldas"
+          },
+          {
+            "_actividad": "Actividad 6",
+            "hora": "14:00",
+            "actividad": "#SéDisruptivo con Design Thinking",
+            "lugar": "Edificio Sabio Caldas"
+          },
+          {
+            "_actividad": "Actividad 7",
             "hora": "15:00",
-            "actividad": "Talleres simultáneos",
-            "lugar": "Laboratorios"
+            "actividad": "STEAM para la sostenibilidad (proyecto estudiantil)",
+            "lugar": "Edificio Sabio Caldas"
           }
         ]
       },
-
       {
-        "_tarjeta": "Tarjeta del Día 2",
-        "nombre": "Día 2 · 18 de octubre",
-
+        "_tarjeta": "Tarjeta de Día 2",
+        "nombre": "Día 2 · 1 de noviembre",
         "actividades": [
           {
             "_actividad": "Actividad 1",
             "hora": "09:00",
-            "actividad": "Conferencia magistral: Creatividad con programación",
-            "lugar": "Auditorio central"
+            "actividad": "NASA Apps Challenge Chía 2024",
+            "lugar": "Edificio Sabio Caldas"
           },
-
           {
             "_actividad": "Actividad 2",
-            "hora": "10:30",
-            "actividad": "Presentación de proyectos estudiantiles",
-            "lugar": "Explanada"
+            "hora": "10:00",
+            "actividad": "Math IA: habilidades para emprender en el aula",
+            "lugar": "Edificio Sabio Caldas"
           },
-
           {
             "_actividad": "Actividad 3",
-            "hora": "12:00",
-            "actividad": "Panel: el futuro de STEAM",
-            "lugar": "Auditorio central"
+            "hora": "11:00",
+            "actividad": "Perfiles STEAM: metodologías activas y trabajo por roles",
+            "lugar": "Edificio Sabio Caldas"
           },
-
           {
             "_actividad": "Actividad 4",
-            "hora": "14:30",
-            "actividad": "Entrega de reconocimientos",
-            "lugar": "Auditorio central"
+            "hora": "14:00",
+            "actividad": "IA generativa en el aula: inclusión y creatividad",
+            "lugar": "Transmisión virtual"
           },
-
           {
             "_actividad": "Actividad 5",
+            "hora": "15:00",
+            "actividad": "Desdigitalización y TecnologIA educativa",
+            "lugar": "Transmisión virtual"
+          },
+          {
+            "_actividad": "Actividad 6",
             "hora": "16:00",
-            "actividad": "Clausura y brindis",
-            "lugar": "Jardín"
+            "actividad": "Flipped Classroom con inteligencia artificial",
+            "lugar": "Transmisión virtual"
+          },
+          {
+            "_actividad": "Actividad 7",
+            "hora": "17:00",
+            "actividad": "Clausura y reconocimientos",
+            "lugar": "Edificio Sabio Caldas"
           }
         ]
       }
     ]
   },
-
   "ponencias": {
     "_que_es": "Lista de ponencias destacadas, cada una con su eje temático.",
     "etiqueta": "Trabajos",
     "titulo": "Ponencias destacadas",
-    "subtitulo": "Algunos de los trabajos más comentados.",
-
+    "subtitulo": "Algunos de los temas que se presentaron.",
     "lista": [
       {
-        "_tarjeta": "Ponencia 1 de 6",
-        "eje": "Evaluación",
-        "titulo": "Evaluar para aprender: experiencias en el aula",
-        "autores": "Mtra. Sofía Herrera, Dr. Mateo Vargas · Univ. Nacional de Colombia"
-      },
-
-      {
-        "_tarjeta": "Ponencia 2 de 6",
-        "eje": "Formación docente",
-        "titulo": "Creatividad con programación: experiencias en el aula",
-        "autores": "Dra. Valentina Ortiz, Dr. Diego Fuentes · UNAM"
-      },
-
-      {
-        "_tarjeta": "Ponencia 3 de 6",
-        "eje": "Gamificación",
-        "titulo": "Robótica educativa para todos: experiencias en el aula",
-        "autores": "Mtra. Camila Duarte, Dr. Ricardo Peña · PUCP Perú"
-      },
-
-      {
-        "_tarjeta": "Ponencia 4 de 6",
-        "eje": "Arte y STEAM",
-        "titulo": "Diseño de retos STEAM: experiencias en el aula",
-        "autores": "Dra. Isabel Cortés, Dr. Carlos Ruiz · Univ. de Chile"
-      },
-
-      {
-        "_tarjeta": "Ponencia 5 de 6",
-        "eje": "Inclusión",
-        "titulo": "Aprendizaje basado en proyectos: experiencias en el aula",
-        "autores": "Mtra. Paula Navarro, Dr. Andrés Salazar · Tec de Monterrey"
-      },
-
-      {
-        "_tarjeta": "Ponencia 6 de 6",
+        "_tarjeta": "Ponencia 1 de 5",
         "eje": "Matemáticas",
-        "titulo": "Del aula a la feria de ciencias: experiencias en el aula",
-        "autores": "Dra. Laura Méndez, Dr. Javier Morales · Univ. de Salamanca"
+        "titulo": "Singy: un entrenador digital para la optimización del aprendizaje de las matemáticas a través del método Singapur",
+        "autores": "Oscar Eduardo Moreno González · Colombia"
+      },
+      {
+        "_tarjeta": "Ponencia 2 de 5",
+        "eje": "Maker",
+        "titulo": "Perfiles STEAM: metodologías activas y trabajo por roles en la fabricación de proyectos educativos",
+        "autores": "Andrés Camilo Joram Ramírez Merchán · Colombia"
+      },
+      {
+        "_tarjeta": "Ponencia 3 de 5",
+        "eje": "Simuladores",
+        "titulo": "La pregunta como técnica eficaz para el aprendizaje con simuladores PhET",
+        "autores": "Rael José Clemente Hernández · Ecuador"
+      },
+      {
+        "_tarjeta": "Ponencia 4 de 5",
+        "eje": "TIC",
+        "titulo": "Uso de las TIC para fortalecer la resolución de problemas matemáticos en grado séptimo",
+        "autores": "Darling Marina Ríos Coronel y Luis Fernando Ávila Ascanio · Colombia"
+      },
+      {
+        "_tarjeta": "Ponencia 5 de 5",
+        "eje": "Proyecto estudiantil",
+        "titulo": "STEAM para la sostenibilidad: integrando a la educación",
+        "autores": "Abel Vega, Luciana Flores, Andrés Yánez y Emily Pozo · Ecuador"
       }
     ]
   },
-
   "talleres": {
     "_que_es": "3 tarjetas de talleres con foto, duración y descripción.",
-    "etiqueta": "Práctica",
-    "titulo": "Talleres",
-    "subtitulo": "Espacios prácticos para aprender haciendo.",
-
+    "etiqueta": "Estudiantes",
+    "titulo": "Proyectos estudiantiles",
+    "subtitulo": "Estudiantes que presentaron sus propios proyectos.",
     "lista": [
       {
         "_tarjeta": "Taller 1 de 3",
-        "titulo": "Diseño de retos STEAM",
-        "duracion": "2 horas",
-        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
-        "imagen": "https://picsum.photos/seed/taller20240/600/400"
+        "titulo": "STEAM Night: una experiencia educativa",
+        "duracion": "Presencial",
+        "descripcion": "Christian Moreira y Laura Bustillos (Ecuador) mostraron una experiencia educativa con luz láser y ciencia.",
+        "imagen": "imagenes/2024/steam-night.jpg"
       },
-
       {
         "_tarjeta": "Taller 2 de 3",
-        "titulo": "Creatividad con programación",
-        "duracion": "3 horas",
-        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
-        "imagen": "https://picsum.photos/seed/taller20241/600/400"
+        "titulo": "SafePets",
+        "duracion": "Virtual",
+        "descripcion": "Fabiana Matamoros, Fabiola Vargas, Sophia Salazar y Sara Retana (Costa Rica) presentaron su proyecto en línea.",
+        "imagen": "imagenes/2024/safepets.jpg"
       },
-
       {
         "_tarjeta": "Taller 3 de 3",
-        "titulo": "Laboratorios de bajo costo",
-        "duracion": "4 horas",
-        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
-        "imagen": "https://picsum.photos/seed/taller20242/600/400"
+        "titulo": "App Magic Girls",
+        "duracion": "Presencial",
+        "descripcion": "Evelin Daniela Acosta Vaca y Sofía Arrieta Montes (Colombia) presentaron una aplicación creada por niñas.",
+        "imagen": "imagenes/2024/app-magic-girls.jpg"
       }
     ]
   },
-
   "galeria": {
     "_que_es": "Cuadrícula de 6 fotos, cada una con su descripción abajo.",
     "etiqueta": "Fotos",
     "titulo": "Galería",
     "subtitulo": "Momentos que nos reunieron.",
-
     "fotos": [
       {
         "_foto": "Foto 1 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20240/600/400",
-        "descripcion": "Ceremonia de inauguración"
+        "imagen": "imagenes/2024/galeria-21.jpg",
+        "descripcion": "Organizadores y ponentes en la sede"
       },
-
       {
         "_foto": "Foto 2 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20241/600/400",
-        "descripcion": "Conferencia magistral"
+        "imagen": "imagenes/2024/galeria-22.jpg",
+        "descripcion": "Presentación en la sede de la Universidad Distrital"
       },
-
       {
         "_foto": "Foto 3 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20242/600/400",
-        "descripcion": "Mesas de ponencias"
+        "imagen": "imagenes/2024/galeria-25.jpg",
+        "descripcion": "Panel de ponentes"
       },
-
       {
         "_foto": "Foto 4 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20243/600/400",
-        "descripcion": "Taller de robótica"
+        "imagen": "imagenes/2024/galeria-26.jpg",
+        "descripcion": "Encuentro entre participantes"
       },
-
       {
         "_foto": "Foto 5 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20244/600/400",
-        "descripcion": "Feria de proyectos"
+        "imagen": "imagenes/2024/galeria-44.jpg",
+        "descripcion": "Participantes en la jornada"
       },
-
       {
         "_foto": "Foto 6 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20245/600/400",
-        "descripcion": "Clausura y brindis"
+        "imagen": "imagenes/2024/galeria-23.jpg",
+        "descripcion": "Kits entregados a los asistentes"
       }
     ]
   },
-
   "documentos": {
     "_que_es": "3 tarjetas con botón de descarga. Cambia 'enlace' por la dirección real del archivo.",
     "etiqueta": "Descargas",
     "titulo": "Documentos del congreso",
-
     "lista": [
       {
         "_tarjeta": "Documento 1 de 3",
@@ -335,7 +341,6 @@
         "texto_boton": "Descargar PDF",
         "enlace": "#"
       },
-
       {
         "_tarjeta": "Documento 2 de 3",
         "icono": "🗓️",
@@ -344,7 +349,6 @@
         "texto_boton": "Descargar PDF",
         "enlace": "#"
       },
-
       {
         "_tarjeta": "Documento 3 de 3",
         "icono": "🏅",
@@ -355,7 +359,6 @@
       }
     ]
   },
-
   "otros_congresos": {
     "_que_es": "Botones con los años para saltar a otro congreso (se generan solos).",
     "etiqueta": "Explorar",

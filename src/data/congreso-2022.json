@@ -1,331 +1,373 @@
 {
   "_COMO_EDITAR": "CÓMO EDITAR: cambia solo el texto que está entre comillas, a la derecha de los dos puntos. Las líneas que empiezan con _ son notas para ti y NO se muestran en la página. Cada sección tiene una nota _que_es que dice qué parte de la pantalla es.",
-
   "_ESTE_ARCHIVO": "Todo lo que se ve en la página del CONGRESO 2022. Las secciones van en el mismo orden que en la página, de arriba hacia abajo.",
-
   "portada": {
     "_que_es": "Franja grande morada de arriba con el título, el lema, la sede y la fecha.",
     "etiqueta": "Memorias del congreso",
     "titulo": "Congreso 2022",
-    "lema": "Volver a encontrarnos: educación híbrida",
-    "sede": "Lima, Perú",
-    "fecha": "20 y 21 de octubre de 2022",
+    "lema": "II CISMA: evento híbrido, presencial y virtual",
+    "sede": "Universidad Indoamérica · Ambato y Quito, Ecuador",
+    "fecha": "17, 18 y 19 de noviembre de 2022",
     "texto_boton_volver": "Volver a las memorias",
-    "imagen_de_fondo": "https://picsum.photos/seed/portada2022/1600/700"
+    "imagen_de_fondo": "imagenes/2022/portada.jpg"
   },
-
   "resumen": {
     "_que_es": "Texto a la izquierda con foto a la derecha, y debajo la fila de 4 cifras.",
     "etiqueta": "Resumen",
     "titulo": "Resumen de la edición",
-
-    "parrafos": ["La edición 2022 del congreso reunió a la comunidad educativa en torno a modalidad híbrida, aula invertida y laboratorios remotos. Durante dos días se compartieron experiencias, investigaciones y buenas prácticas.", "Se presentaron 159 ponencias, se realizaron talleres prácticos y se contó con la participación de invitados de 12 países, en un ambiente de diálogo y colaboración."],
-
-    "imagen": "https://picsum.photos/seed/resumen2022/600/400",
-
+    "parrafos": [
+      "El II Congreso Internacional de STEAM y Metodologías Activas (CISMA 2022) se vivió como un evento híbrido: la inauguración y las jornadas presenciales tuvieron lugar en la Universidad Indoamérica, en sus sedes de Ambato (17 de noviembre) y Quito (18 de noviembre), y el 19 de noviembre fue totalmente en línea.",
+      "Durante tres días se presentaron charlas sobre robótica educativa, gamificación, aprendizaje basado en proyectos, simulaciones PhET y aula invertida. Hubo además un Festival Matemático, espacios con instituciones educativas participantes y premios patrocinados para los asistentes."
+    ],
+    "imagen": "imagenes/2022/resumen.jpg",
     "cifras": [
       {
         "_cifra": "Cifra 1 de 4",
         "icono": "🎤",
-        "numero": "159",
-        "etiqueta": "Ponencias"
+        "numero": "32",
+        "etiqueta": "Charlas"
       },
-
       {
         "_cifra": "Cifra 2 de 4",
-        "icono": "👥",
-        "numero": "1.900",
-        "etiqueta": "Asistentes"
+        "icono": "🎁",
+        "numero": "6",
+        "etiqueta": "Premios patrocinados"
       },
-
       {
         "_cifra": "Cifra 3 de 4",
         "icono": "🌎",
-        "numero": "12",
-        "etiqueta": "Países"
+        "numero": "11",
+        "etiqueta": "Países de los ponentes"
       },
-
       {
         "_cifra": "Cifra 4 de 4",
-        "icono": "🛠️",
-        "numero": "20",
-        "etiqueta": "Talleres"
+        "icono": "📅",
+        "numero": "3",
+        "etiqueta": "Días de congreso"
       }
     ]
   },
-
   "conferencistas": {
     "_que_es": "4 tarjetas con foto redonda, nombre, cargo, país y título de la charla.",
     "etiqueta": "Invitados",
     "titulo": "Conferencistas invitados",
-    "subtitulo": "Voces destacadas de la educación STEAM.",
-
+    "subtitulo": "Voces de la educación STEAM de varios países.",
     "lista": [
       {
-        "_tarjeta": "Conferencista 1 de 4",
-        "nombre": "Dra. Valentina Ortiz",
-        "cargo": "Catedrática invitada",
-        "pais": "Chile",
-        "charla": "Datos y ciudadanía digital",
-        "foto": "https://i.pravatar.cc/300?img=17"
-      },
-
-      {
-        "_tarjeta": "Conferencista 2 de 4",
-        "nombre": "Dr. Mateo Vargas",
-        "cargo": "Investigador invitado",
-        "pais": "Argentina",
-        "charla": "Aprendizaje basado en proyectos",
-        "foto": "https://i.pravatar.cc/300?img=18"
-      },
-
-      {
-        "_tarjeta": "Conferencista 3 de 4",
-        "nombre": "Mtra. Paula Navarro",
-        "cargo": "Catedrática invitada",
+        "_tarjeta": "Conferencista 1 de 8",
+        "nombre": "Janio Jadán Guerrero",
+        "cargo": "Director de Investigación, Univ. Indoamérica",
         "pais": "Ecuador",
-        "charla": "Robótica educativa para todos",
-        "foto": "https://i.pravatar.cc/300?img=19"
+        "charla": "Home Labs",
+        "foto": "imagenes/2022/ponentes/janio-jadan.jpg"
       },
-
       {
-        "_tarjeta": "Conferencista 4 de 4",
-        "nombre": "Dr. Carlos Ruiz",
-        "cargo": "Investigador invitado",
+        "_tarjeta": "Conferencista 2 de 8",
+        "nombre": "Lisseth Urquiaga",
+        "cargo": "Ingeniera industrial y consultora",
+        "pais": "Perú",
+        "charla": "El efecto Wow de las herramientas disruptivas para potenciar el aprendizaje",
+        "foto": "imagenes/2022/ponentes/lisseth-urquiaga.jpg"
+      },
+      {
+        "_tarjeta": "Conferencista 3 de 8",
+        "nombre": "Rael José Clemente Hernández",
+        "cargo": "PhET Fellow, Universidad de Colorado Boulder",
+        "pais": "Ecuador",
+        "charla": "Simulaciones PhET, un aliado para la educación STEAM",
+        "foto": "imagenes/2022/ponentes/rael-clemente.jpg"
+      },
+      {
+        "_tarjeta": "Conferencista 4 de 8",
+        "nombre": "Germán Lanfranco",
+        "cargo": "Fundador de la plataforma Mobbyt",
+        "pais": "Argentina",
+        "charla": "Juegos digitales para volver al cuaderno de clase",
+        "foto": "imagenes/2022/ponentes/german-lanfranco.jpg"
+      },
+      {
+        "_tarjeta": "Conferencista 5 de 8",
+        "nombre": "Karina Sarro",
+        "cargo": "Lic. en Comunicación y Medios",
+        "pais": "Argentina",
+        "charla": "La trama de la robótica educativa: una propuesta tecno-pedagógica",
+        "foto": "imagenes/2022/ponentes/karina-sarro.jpg"
+      },
+      {
+        "_tarjeta": "Conferencista 6 de 8",
+        "nombre": "Franahid D'silva Signe",
+        "cargo": "Doctora en Educación",
+        "pais": "Venezuela",
+        "charla": "Metodologías activas para dinamizar la educación virtual",
+        "foto": "imagenes/2022/ponentes/franahid-dsilva.jpg"
+      },
+      {
+        "_tarjeta": "Conferencista 7 de 8",
+        "nombre": "Antonio González Grez",
+        "cargo": "Director de Innovación Digital",
+        "pais": "Chile",
+        "charla": "Modelos, estrategias y técnicas para los nuevos escenarios formativos",
+        "foto": "imagenes/2022/ponentes/antonio-gonzalez.jpg"
+      },
+      {
+        "_tarjeta": "Conferencista 8 de 8",
+        "nombre": "Domingo Borba",
+        "cargo": "Doctorando en Educación",
         "pais": "Uruguay",
-        "charla": "Evaluar para aprender",
-        "foto": "https://i.pravatar.cc/300?img=20"
+        "charla": "El aula invertida en acción: un estudio de caso en posgrado",
+        "foto": "imagenes/2022/ponentes/domingo-borba.jpg"
       }
     ]
   },
-
   "programa": {
     "_que_es": "Dos tarjetas (Día 1 y Día 2) con la agenda por horas.",
     "etiqueta": "Agenda",
     "titulo": "Programa del congreso",
-    "subtitulo": "Así se vivieron los dos días del evento.",
-
+    "subtitulo": "Tres días, dos sedes y un día virtual. Horarios de Colombia, Ecuador y Perú.",
     "dias": [
       {
-        "_tarjeta": "Tarjeta del Día 1",
-        "nombre": "Día 1 · 20 de octubre",
-
+        "_tarjeta": "Tarjeta de Día 1",
+        "nombre": "Día 1 · jueves 17 de noviembre",
         "actividades": [
           {
             "_actividad": "Actividad 1",
-            "hora": "08:30",
-            "actividad": "Registro y bienvenida",
-            "lugar": "Vestíbulo principal"
+            "hora": "08:20",
+            "actividad": "Simulaciones PhET, un aliado para la educación STEAM",
+            "lugar": "Indoamérica · Ambato"
           },
-
           {
             "_actividad": "Actividad 2",
-            "hora": "09:30",
-            "actividad": "Ceremonia de inauguración",
-            "lugar": "Auditorio central"
+            "hora": "08:40",
+            "actividad": "Fomento de la educación STEM en edades tempranas",
+            "lugar": "Indoamérica · Ambato"
           },
-
           {
             "_actividad": "Actividad 3",
-            "hora": "10:30",
-            "actividad": "Conferencia magistral: Datos y ciudadanía digital",
-            "lugar": "Auditorio central"
+            "hora": "14:20",
+            "actividad": "Gamificando la educación STEAM",
+            "lugar": "Indoamérica · Ambato"
           },
-
           {
             "_actividad": "Actividad 4",
-            "hora": "12:00",
-            "actividad": "Mesas de ponencias",
-            "lugar": "Salas A, B y C"
+            "hora": "15:00",
+            "actividad": "Alfabetización digital: un reto en pandemia llevado al aula rural",
+            "lugar": "Indoamérica · Ambato"
           },
-
           {
             "_actividad": "Actividad 5",
-            "hora": "15:00",
-            "actividad": "Talleres simultáneos",
-            "lugar": "Laboratorios"
+            "hora": "15:20",
+            "actividad": "La experiencia del ABP y la gamificación como metodología activa",
+            "lugar": "Indoamérica · Ambato"
+          },
+          {
+            "_actividad": "Actividad 6",
+            "hora": "16:40",
+            "actividad": "La robótica educativa y su preparación a los niños para un mundo tecnológico",
+            "lugar": "Indoamérica · Ambato"
           }
         ]
       },
-
       {
-        "_tarjeta": "Tarjeta del Día 2",
-        "nombre": "Día 2 · 21 de octubre",
-
+        "_tarjeta": "Tarjeta de Día 2",
+        "nombre": "Día 2 · viernes 18 de noviembre",
         "actividades": [
           {
             "_actividad": "Actividad 1",
-            "hora": "09:00",
-            "actividad": "Conferencia magistral: Laboratorios de bajo costo",
-            "lugar": "Auditorio central"
+            "hora": "08:00",
+            "actividad": "Festival Matemático",
+            "lugar": "Indoamérica · Quito"
           },
-
           {
             "_actividad": "Actividad 2",
-            "hora": "10:30",
-            "actividad": "Presentación de proyectos estudiantiles",
-            "lugar": "Explanada"
+            "hora": "09:00",
+            "actividad": "Home Labs",
+            "lugar": "Indoamérica · Quito"
           },
-
           {
             "_actividad": "Actividad 3",
-            "hora": "12:00",
-            "actividad": "Panel: el futuro de STEAM",
-            "lugar": "Auditorio central"
+            "hora": "09:15",
+            "actividad": "Consolidación de los procesos investigativos en la I.E. San José de La Salle",
+            "lugar": "Virtual"
           },
-
           {
             "_actividad": "Actividad 4",
-            "hora": "14:30",
-            "actividad": "Entrega de reconocimientos",
-            "lugar": "Auditorio central"
+            "hora": "14:00",
+            "actividad": "Competencias docentes y STEAM para el fomento de la innovación educativa",
+            "lugar": "Indoamérica · Quito"
           },
-
           {
             "_actividad": "Actividad 5",
-            "hora": "16:00",
-            "actividad": "Clausura y brindis",
-            "lugar": "Jardín"
+            "hora": "14:40",
+            "actividad": "Juegos serios como instrumento facilitador del aprendizaje cognitivo",
+            "lugar": "Indoamérica · Quito"
+          },
+          {
+            "_actividad": "Actividad 6",
+            "hora": "16:20",
+            "actividad": "Enfoque STEAM en poblaciones vulnerables de Guatemala",
+            "lugar": "Indoamérica · Quito"
+          }
+        ]
+      },
+      {
+        "_tarjeta": "Tarjeta de Día 3",
+        "nombre": "Día 3 · sábado 19 de noviembre",
+        "actividades": [
+          {
+            "_actividad": "Actividad 1",
+            "hora": "08:00",
+            "actividad": "El aula invertida en acción: un estudio de caso en posgrado",
+            "lugar": "Virtual"
+          },
+          {
+            "_actividad": "Actividad 2",
+            "hora": "08:20",
+            "actividad": "Modelos, estrategias y técnicas para los nuevos escenarios formativos",
+            "lugar": "Virtual"
+          },
+          {
+            "_actividad": "Actividad 3",
+            "hora": "09:00",
+            "actividad": "Evidencias de aprendizaje: estudiantes como productores de videojuegos",
+            "lugar": "Virtual"
+          },
+          {
+            "_actividad": "Actividad 4",
+            "hora": "09:20",
+            "actividad": "El efecto Wow de las herramientas disruptivas",
+            "lugar": "Virtual"
+          },
+          {
+            "_actividad": "Actividad 5",
+            "hora": "11:00",
+            "actividad": "Juegos digitales para volver al cuaderno de clase",
+            "lugar": "Virtual"
+          },
+          {
+            "_actividad": "Actividad 6",
+            "hora": "11:40",
+            "actividad": "La trama de la robótica educativa",
+            "lugar": "Virtual"
           }
         ]
       }
     ]
   },
-
   "ponencias": {
     "_que_es": "Lista de ponencias destacadas, cada una con su eje temático.",
     "etiqueta": "Trabajos",
     "titulo": "Ponencias destacadas",
-    "subtitulo": "Algunos de los trabajos más comentados.",
-
+    "subtitulo": "Algunos de los temas que se presentaron.",
     "lista": [
       {
         "_tarjeta": "Ponencia 1 de 6",
-        "eje": "Gamificación",
-        "titulo": "Datos y ciudadanía digital: experiencias en el aula",
-        "autores": "Dra. Valentina Ortiz, Dr. Diego Fuentes · PUCP Perú"
+        "eje": "Educación STEM",
+        "titulo": "Fomento de la educación STEM en edades tempranas",
+        "autores": "Marcos Almeida · Ecuador"
       },
-
       {
         "_tarjeta": "Ponencia 2 de 6",
-        "eje": "Arte y STEAM",
-        "titulo": "Laboratorios de bajo costo: experiencias en el aula",
-        "autores": "Mtra. Camila Duarte, Dr. Ricardo Peña · Univ. de Chile"
+        "eje": "ABP y gamificación",
+        "titulo": "La experiencia del ABP y la gamificación como metodología activa",
+        "autores": "José Manuel Gómez · Ecuador"
       },
-
       {
         "_tarjeta": "Ponencia 3 de 6",
-        "eje": "Inclusión",
-        "titulo": "Evaluar para aprender: experiencias en el aula",
-        "autores": "Dra. Isabel Cortés, Dr. Carlos Ruiz · Tec de Monterrey"
+        "eje": "Videojuegos",
+        "titulo": "Evidencias de aprendizaje: estudiantes como productores de videojuegos educativos con Mobbyt",
+        "autores": "Pedro Figueroa · Argentina"
       },
-
       {
         "_tarjeta": "Ponencia 4 de 6",
-        "eje": "Matemáticas",
-        "titulo": "Creatividad con programación: experiencias en el aula",
-        "autores": "Mtra. Paula Navarro, Dr. Andrés Salazar · Univ. de Salamanca"
+        "eje": "Juegos serios",
+        "titulo": "Juegos serios como instrumento facilitador del aprendizaje cognitivo",
+        "autores": "Patricia Acosta · Ecuador"
       },
-
       {
         "_tarjeta": "Ponencia 5 de 6",
-        "eje": "Robótica",
-        "titulo": "Robótica educativa para todos: experiencias en el aula",
-        "autores": "Dra. Laura Méndez, Dr. Javier Morales · Univ. de La Rioja"
+        "eje": "Matemáticas",
+        "titulo": "Desarrollo de habilidades algebraicas tempranas en primaria, a través del método Singapur",
+        "autores": "Oscar Moreno · Colombia"
       },
-
       {
         "_tarjeta": "Ponencia 6 de 6",
-        "eje": "IA educativa",
-        "titulo": "Diseño de retos STEAM: experiencias en el aula",
-        "autores": "Mtra. Sofía Herrera, Dr. Mateo Vargas · CUT Laguna"
+        "eje": "Modelado",
+        "titulo": "Trackeando y modelando el movimiento de un cuerpo: tiro parabólico y función cuadrática",
+        "autores": "Astrid Torregroza · Colombia"
       }
     ]
   },
-
   "talleres": {
     "_que_es": "3 tarjetas de talleres con foto, duración y descripción.",
     "etiqueta": "Práctica",
     "titulo": "Talleres",
-    "subtitulo": "Espacios prácticos para aprender haciendo.",
-
+    "subtitulo": "Espacios para aprender haciendo y premios para los participantes.",
     "lista": [
       {
         "_tarjeta": "Taller 1 de 3",
-        "titulo": "Creatividad con programación",
-        "duracion": "2 horas",
-        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
-        "imagen": "https://picsum.photos/seed/taller20220/600/400"
+        "titulo": "Festival Matemático",
+        "duracion": "1 jornada",
+        "descripcion": "Espacio del viernes 18 con once participantes que compartieron propuestas para aprender matemáticas de forma lúdica.",
+        "imagen": "imagenes/2022/festival-matematico.jpg"
       },
-
       {
         "_tarjeta": "Taller 2 de 3",
-        "titulo": "Laboratorios de bajo costo",
-        "duracion": "3 horas",
-        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
-        "imagen": "https://picsum.photos/seed/taller20221/600/400"
+        "titulo": "Curso de metodologías activas",
+        "duracion": "100 personas",
+        "descripcion": "Curso patrocinado por Empower TIC, entregado como premio a los participantes del congreso.",
+        "imagen": "imagenes/2022/curso-metodologias.jpg"
       },
-
       {
         "_tarjeta": "Taller 3 de 3",
-        "titulo": "Del aula a la feria de ciencias",
-        "duracion": "4 horas",
-        "descripcion": "Taller práctico con materiales de bajo costo y ejemplos listos para aplicar en el aula.",
-        "imagen": "https://picsum.photos/seed/taller20222/600/400"
+        "titulo": "Curso de resolución de problemas para niños",
+        "duracion": "50 cupos",
+        "descripcion": "Curso patrocinado por Innomath Latinoamérica, entregado como premio a los participantes.",
+        "imagen": "imagenes/2022/curso-innomath.jpg"
       }
     ]
   },
-
   "galeria": {
     "_que_es": "Cuadrícula de 6 fotos, cada una con su descripción abajo.",
     "etiqueta": "Fotos",
     "titulo": "Galería",
     "subtitulo": "Momentos que nos reunieron.",
-
     "fotos": [
       {
         "_foto": "Foto 1 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20220/600/400",
-        "descripcion": "Ceremonia de inauguración"
+        "imagen": "imagenes/2022/galeria-37.jpg",
+        "descripcion": "Promoción oficial del evento híbrido"
       },
-
       {
         "_foto": "Foto 2 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20221/600/400",
-        "descripcion": "Conferencia magistral"
+        "imagen": "imagenes/2022/galeria-6.jpg",
+        "descripcion": "Sedes de Ambato y Quito de la Universidad Indoamérica"
       },
-
       {
         "_foto": "Foto 3 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20222/600/400",
-        "descripcion": "Mesas de ponencias"
+        "imagen": "imagenes/2022/galeria-3.jpg",
+        "descripcion": "Patrocinadores oficiales del congreso"
       },
-
       {
         "_foto": "Foto 4 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20223/600/400",
-        "descripcion": "Taller de robótica"
+        "imagen": "imagenes/2022/galeria-4.jpg",
+        "descripcion": "Instituciones educativas participantes"
       },
-
       {
         "_foto": "Foto 5 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20224/600/400",
-        "descripcion": "Feria de proyectos"
+        "imagen": "imagenes/2022/galeria-28.jpg",
+        "descripcion": "Festival Matemático"
       },
-
       {
         "_foto": "Foto 6 de 6",
-        "imagen": "https://picsum.photos/seed/galeria20225/600/400",
-        "descripcion": "Clausura y brindis"
+        "imagen": "imagenes/2022/galeria-1.jpg",
+        "descripcion": "Equipo evaluador"
       }
     ]
   },
-
   "documentos": {
     "_que_es": "3 tarjetas con botón de descarga. Cambia 'enlace' por la dirección real del archivo.",
     "etiqueta": "Descargas",
     "titulo": "Documentos del congreso",
-
     "lista": [
       {
         "_tarjeta": "Documento 1 de 3",
@@ -335,7 +377,6 @@
         "texto_boton": "Descargar PDF",
         "enlace": "#"
       },
-
       {
         "_tarjeta": "Documento 2 de 3",
         "icono": "🗓️",
@@ -344,7 +385,6 @@
         "texto_boton": "Descargar PDF",
         "enlace": "#"
       },
-
       {
         "_tarjeta": "Documento 3 de 3",
         "icono": "🏅",
@@ -355,7 +395,6 @@
       }
     ]
   },
-
   "otros_congresos": {
     "_que_es": "Botones con los años para saltar a otro congreso (se generan solos).",
     "etiqueta": "Explorar",
