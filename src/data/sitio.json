@@ -93,21 +93,21 @@
         "_dato": "Dato 1",
         "icono": "✉️",
         "etiqueta": "Correo",
-        "valor": "contacto@cisma.com"
+        "valor": "infocismalatam@gmail.com"
       },
 
       {
         "_dato": "Dato 2",
         "icono": "📞",
-        "etiqueta": "Teléfono",
-        "valor": "+52 800 123 4567"
+        "etiqueta": "WhatsApp - Usuario",
+        "valor": "@profemarcoschacon"
       },
 
       {
         "_dato": "Dato 3",
         "icono": "📍",
         "etiqueta": "Sede 2026",
-        "valor": "CUT Laguna, México"
+        "valor": "CUT  LAGUNA UNIVERSIDAD"
       }
     ],
 
